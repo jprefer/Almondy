@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+    <title>St. Patrick's Day Weekend in Newport, RI | Almondy Inn</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="description" content="Celebrate St. Patrick's Day weekend, March 12 to 14, 2027, at the Almondy Inn in downtown Newport, RI. Parade day on March 13, fireplace rooms, breakfast, wine and cheese.">
+
+    <!-- External CSS libraries -->
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="css/bootstrap-submenu.css">
+    <link rel="stylesheet" type="text/css" href="css/bootstrap-select.min.css">
+    <link rel="stylesheet" type="text/css" href="fonts/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="fonts/flaticon/font/flaticon.css">
+    <link rel="stylesheet" type="text/css" href="fonts/linearicons/style.css">
+    <link rel="stylesheet" type="text/css"  href="css/jquery.mCustomScrollbar.css">
+    <link rel="stylesheet" type="text/css"  href="css/bootstrap-datepicker.min.css">
+
+    <!-- Custom stylesheet -->
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css" id="style_sheet" href="css/skins/burgundy.css">
+
+    <!-- Favicon icon -->
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon" >
+
+    <!-- Google fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+    <link rel="stylesheet" type="text/css" href="css/ie10-viewport-bug-workaround.css">
+
+    <!-- Just for debugging purposes. Don't actually copy these 2 lines! -->
+    <!--[if lt IE 9]><script  src="js/ie8-responsive-file-warning.js"></script><![endif]-->
+    <script  src="js/ie-emulation-modes-warning.js"></script>
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script  src="js/html5shiv.min.js"></script>
+    <script  src="js/respond.min.js"></script>
+    <![endif]-->
+    <!-- For Form -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function() {
+
+            $("#submit").click(function(e) {
+                e.preventDefault();
+
+                var name = $("#name").val(),
+                    email = $("#email").val(),
+                    phone = $("#phone").val(),
+                    wsource = $("#wsource").val(),
+                    desc = $("#desc").val();
+
+                $.ajax({
+                    type: "POST",
+                    url: 'https://6632bs8ve0.execute-api.us-east-1.amazonaws.com/TestAPI/contact-us',
+                    contentType: 'application/json',
+                    data: JSON.stringify({
+                        'name': name,
+                        'phone':phone,
+                        'email': email,
+                        'desc': desc,
+                        'wsource': "www.AlmondyInn.com - BurgundyRoom_EmailCapture"
+                    }),
+                    success: function(res){
+                        $('#form-response').text('Thank You Message Sent.');
+                        
+					
+                    },
+                    error: function(){
+                        $('#form-response').text('Error.');
+                    }
+                });
+
+            })
+
+        });
+    </script> 
+    <!-- Begin For WebREzPro Booking Engine Standard Form-->
+<!--<script type="text/javascript" src="https://widgets.webrez.com/Javascript/embed_bookingrequest.version26.js?hotel_id=2029&format=portrait&max_adults=6&max_beds=2&date_format=mm-dd-yy&version=2"></script>-->
+<!-- End For WebREzPro Booking Engine-->
+<!--- Custom DatePicker For Web Rez Pro -->
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+
+urlParams = new URLSearchParams(window.location.search);
+myParam = urlParams.get('hotel_id');
+
+setup_parameters =
+	{
+	"hotel_id": myParam || "2029",				// required - your WebRezPro hotel id must be entered
+	"date_format":"D M dd, yy", 	// optional - default is 'DD M dd, yy'
+	"default_days_in_advance":"0",	// optional - default is 0 days in advance,
+	"flag_turnoff_autoload_date":"0" // 0 = arrival and departure dates automatically loaded, 1 = not loaded, default is 0
+	};
+</script>
+
+
+<!-- End ustom Date Picker For Web REz Pro -->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0XZZQX42XC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-0XZZQX42XC');
+</script>
+<!-- Facebook Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '259482429451861');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=259482429451861&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Facebook Pixel Code -->
+</head>
+<body>
+
+<div class="page_loader"></div>
+
+
+
+<!-- Top header start -->
+<header class="top-header hidden-xs" id="top">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-md-8 col-sm-8">
+                <div class="list-inline">
+                    <a href="tel:+1-401-848-7202"><i class="fa fa-phone"></i>Call Us +1-401-848-7202</a>
+                    <a href="mailto:info@AlmondyInn.com"><i class="fa fa-envelope"></i>info@AlmondyInn.com</a>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-4">
+                <ul class="top-social-media pull-right">
+                    <li>
+                        <a href="https://secure.webrez.com/hotel/2029?rc_id=14909" class="sign-in"><i class="fa fa-calendar"></i> Book Now</a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+    </div>
+</header>
+<!-- Top header end -->
+
+
+<!-- Main header start -->
+<header class="main-header main-header-4">
+    <div class="container">
+        <nav class="navbar navbar-default">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#app-navigation" aria-expanded="false">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a href="index.html" class="logo">
+                    <img src="img/logos/logo.png" alt="The Almondy Inn logo">
+                </a>
+            </div>
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="navbar-collapse collapse" role="navigation" aria-expanded="true" id="app-navigation">
+                <ul class="nav navbar-nav ml-auto">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="https://cloud.threshold360.com/locations/7837788?cta_label=&cta_url=&analyticsSource=websiteTopBar" target=”_blank” >Virtual Tour</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                    
+                   <li>  <a href="https://secure.webrez.com/hotel/2029?rc_id=14909" class="sign-in"><i class="fa fa-calendar"></i> Book</a></li>
+                    <li><a href="index.html#specialevents">Special Events</a></li>
+                     <li><a href="gallery.html">Gallery</a></li>
+                     <li><a href="innpolicies.html">Inn Policies</a></li>
+                      <li><a href="index.html#contactus">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="header-search animated fadeInDown">
+            <form class="form-inline">
+                <input type="text" class="form-control" id="searchKey" placeholder="Search...">
+                <div class="search-btns">
+                    <button type="submit" class="btn btn-default">Search</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</header>
+<!-- Main header end -->
+
+<!-- Sub banner start -->
+<div class="sub-banner overview-bgi">
+    <div class="container">
+        <div class="breadcrumb-area">
+            <h1>St. Patrick's Day Weekend in Newport</h1>
+            <ul class="breadcrumbs">
+                <li><a href="index.html">Home</a></li>
+                <li class="active">St. Patrick's Day Weekend</li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- Sub Banner end -->
+
+<!-- St. Patrick's section start -->
+<div class="page-wrap-fix">
+<div class="content-area-15">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 col-md-offset-2 col-xs-12 text-center" style="margin-bottom:45px;">
+                <h2>Friday, March 12 to Sunday, March 14, 2027</h2>
+                <p>Newport's St. Patrick's Day Parade is on Saturday, March 13. Stay in a Victorian inn in downtown Newport, light the fireplace in your room after a day out, and wake up to a cooked breakfast. Walk to the harbor, Thames Street and the pubs, and leave the car parked all weekend.</p>
+                <a href="https://secure.webrez.com/hotel/2029" target="_blank" class="btn btn-outline2 btn-md">Check availability</a>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xs-12"><h2 style="margin-bottom:10px;">Four rooms with a fireplace</h2>
+            <p style="margin-bottom:25px;">Each one has a four-poster bed and a Jacuzzi tub/shower, apart from Captain's Quarters, which has its own full kitchen.</p></div>
+                <div class="col-sm-6" style="margin-bottom:30px;">
+                    <a href="rooms-bluebay.html"><img src="img/bluebay_02a.jpg" alt="BlueBay Room at the Almondy Inn, Newport RI" class="img-responsive" style="width:100%;aspect-ratio:3/2;object-fit:cover;"></a>
+                    <h3 style="margin-top:15px;"><a href="rooms-bluebay.html">BlueBay Room</a></h3>
+                    <p>Four-poster queen bed, bedside fireplace and a Jacuzzi tub/shower. Bay windows look out to the water and the Newport Bridge.</p>
+                </div>
+                <div class="col-sm-6" style="margin-bottom:30px;">
+                    <a href="rooms-burgundy.html"><img src="img/burgundy_05a.jpg" alt="Burgundy Room at the Almondy Inn, Newport RI" class="img-responsive" style="width:100%;aspect-ratio:3/2;object-fit:cover;"></a>
+                    <h3 style="margin-top:15px;"><a href="rooms-burgundy.html">Burgundy Room</a></h3>
+                    <p>A ground floor suite with deep maroon walls, a four-poster king bed, bedside fireplace, separate living room and Jacuzzi tub/shower.</p>
+                </div>
+                <div class="col-sm-6" style="margin-bottom:30px;">
+                    <a href="rooms-sunset.html"><img src="img/sunset_02a.jpg" alt="Sunset Room at the Almondy Inn, Newport RI" class="img-responsive" style="width:100%;aspect-ratio:3/2;object-fit:cover;"></a>
+                    <h3 style="margin-top:15px;"><a href="rooms-sunset.html">Sunset Room</a></h3>
+                    <p>A four-poster queen bed, a fireplace, and views of Narragansett Bay and the sunset.</p>
+                </div>
+                <div class="col-sm-6" style="margin-bottom:30px;">
+                    <a href="rooms-captain.html"><img src="img/captain_04a.jpg" alt="Captain's Quarters at the Almondy Inn, Newport RI" class="img-responsive" style="width:100%;aspect-ratio:3/2;object-fit:cover;"></a>
+                    <h3 style="margin-top:15px;"><a href="rooms-captain.html">Captain's Quarters</a></h3>
+                    <p>Our third floor penthouse, with two master suites, a fireplace, a full kitchen and two balconies overlooking the bay and bridge.</p>
+                </div>
+        </div>
+        <div class="row" style="margin-top:20px;">
+            <div class="col-md-5 col-md-offset-1 col-sm-6 col-xs-12">
+                <h2>Included with every stay</h2>
+                <p>Breakfast is served every morning from 8:30 to 10:00. Fresh baked cookies come out of the oven at 2:00 PM, and wine and cheese is poured from 5:00 to 6:00 PM. Free Wi-Fi is in every room, and you can walk to the harbor, Thames Street and the restaurants downtown.</p>
+            </div>
+            <div class="col-md-5 col-sm-6 col-xs-12">
+                <img src="img/winecheese.jpg" alt="Wine and cheese table at the Almondy Inn, Newport RI" class="img-responsive" style="width:100%;max-width:420px;">
+            </div>
+        </div>
+        <div class="row" style="margin-top:40px;">
+            <div class="col-md-5 col-md-offset-1 col-sm-6 col-xs-12">
+                <img src="img/package_01.jpg" alt="Champagne bucket, glasses, strawberries, chocolates and cupcakes from an Almondy Inn package" class="img-responsive" style="width:100%;max-width:420px;margin-bottom:20px;">
+            </div>
+            <div class="col-md-5 col-sm-6 col-xs-12">
+                <h2>Add a celebration package</h2>
+                <p>Want something waiting for you in the room? Choose one of our Just Because packages. Prices are website special rates, plus tax.</p>
+                <p style="margin-bottom:12px;"><b>Package I, $175</b><br>French champagne, a dozen roses, a box of chocolates and two cupcakes, to toast the weekend.</p><p style="margin-bottom:12px;"><b>Package II, $125</b><br>Sparkling wine, a dozen roses, a box of chocolates and two cupcakes.</p><p style="margin-bottom:12px;"><b>Package III, $75</b><br>Sparkling wine and a dozen roses, a simple way to start the evening.</p>
+                <p>Book your room first, then call <a href="tel:+14018487202">+1 401-848-7202</a> to add a package.</p>
+            </div>
+        </div>
+        <div class="row" style="margin-top:40px;">
+            <div class="col-md-8 col-md-offset-2 col-xs-12">
+                <h2 style="margin-bottom:25px;">A weekend in Newport</h2>
+                <div style="border-left:3px solid #6E0A1E;padding-left:20px;margin-bottom:28px;">
+                    <h3 style="margin-top:0;">Friday, March 12</h3>
+                    <p>Settle into your room and light the fireplace. Join us for wine and cheese between 5:00 and 6:00 PM, then walk down to Thames Street and Bowen's Wharf. Newport has Irish pubs, including Brick Alley Pub on Thames Street and the Fastnet Pub, so look for live music and specials. It is a good night to get your dinner reservation sorted for tomorrow.</p>
+                </div>
+                <div style="border-left:3px solid #6E0A1E;padding-left:20px;margin-bottom:28px;">
+                    <h3 style="margin-top:0;">Saturday, March 13, Parade Day</h3>
+                    <p>Have breakfast early. The Newport St. Patrick's Day Parade is today. In recent years it has started at Newport City Hall at 11:00 AM and run down Thames Street to Carroll Avenue, rain or shine. Bring a warm layer and a green scarf. Come back to the inn for fresh baked cookies at 2:00 PM, put your feet up, then head out again for the pubs and dinner.</p>
+                </div>
+                <div style="border-left:3px solid #6E0A1E;padding-left:20px;margin-bottom:28px;">
+                    <h3 style="margin-top:0;">Sunday, March 14</h3>
+                    <p>Clocks spring forward this morning, so you lose an hour, which is a good reason for a slow breakfast. Walk the Cliff Walk, a 3.5 mile path along the bluffs above Easton's Beach, or drive Ocean Drive. Then one more look at the harbor before you head home.</p>
+                </div>
+                <p><small>The parade date is March 13, 2027. Start time, route and the pub and event schedules can change, so check <a href="https://www.newportirish.com" target="_blank" rel="noopener">newportirish.com</a> and the Museum of Newport Irish History's <a href="https://newportirishhistory.org" target="_blank" rel="noopener">Irish Heritage Month calendar</a> before you go.</small></p>
+            </div>
+        </div>
+        <div class="row" style="margin-top:30px;">
+            <div class="col-xs-12"><h2 style="margin-bottom:25px;">What our guests say</h2></div>
+                <div class="col-md-4 col-sm-12" style="margin-bottom:25px;">
+                    <div style="border-left:3px solid #6E0A1E;padding-left:18px;"><p style="margin-bottom:8px;">We loved our stay! The house was crisp and clean. The breakfast was really gourmet and fantastic, both days. All the staff were absolutely lovely. The location was perfect....definitely be visiting again!</p><p style="font-size:14px;margin:0;"><i>Diane J, guest</i></p></div>
+                </div>
+                <div class="col-md-4 col-sm-12" style="margin-bottom:25px;">
+                    <div style="border-left:3px solid #6E0A1E;padding-left:18px;"><p style="margin-bottom:8px;">Location was Amazing!Could walk everywhere, parked car and never used it until we checked out!Breakfast was Wonderful! Delicious!</p><p style="font-size:14px;margin:0;"><i>Lorraine M, guest</i></p></div>
+                </div>
+                <div class="col-md-4 col-sm-12" style="margin-bottom:25px;">
+                    <div style="border-left:3px solid #6E0A1E;padding-left:18px;"><p style="margin-bottom:8px;">The Almondy Inn is a must stay! We absolutely adored our stay. The house is beautiful....and the location is perfect for exploring, restaurants and the harbor!</p><p style="font-size:14px;margin:0;"><i>Brooke, guest</i></p></div>
+                </div>
+        </div>
+        <div class="row" style="margin-top:30px;">
+            <div class="col-md-8 col-md-offset-2 col-xs-12 text-center">
+                <h2>Reserve your weekend</h2>
+                <p>Questions about a room or the weekend? Call <a href="tel:+14018487202">+1 401-848-7202</a> or email <a href="mailto:innkeepers@almondyinn.com">innkeepers@almondyinn.com</a>.</p>
+                <a href="https://secure.webrez.com/hotel/2029" target="_blank" class="btn btn-outline2 btn-md">Check availability</a>
+                <p style="margin-top:20px;"><a href="rooms.html">See all rooms and suites</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- St. Patrick's section end -->
+<!-- Partners block start -->
+<div class="partners-block">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="carousel our-partners slide" id="ourPartners">
+                    <div class="carousel-inner">
+                        <div class="item active">
+                            <div class="col-xs-12 col-sm-6 col-md-3 partner-box">
+                                <a target="_blank" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html">
+                                    <img src="img/TC_2021.jpg" alt="TripAdvisor award badge, 2021">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3 partner-box">
+                               <a target="_blank" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html">
+                                    <img src="img/TC_2020.jpg" alt="TripAdvisor award badge, 2020">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3 partner-box">
+                                <a target="_blank" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html">
+                                    <img src="img/TC_2019.jpg" alt="TripAdvisor award badge, 2019">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3 partner-box">
+                                <a target="_blank" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html">
+                                    <img src="img/TC_2017.jpg" alt="TripAdvisor award badge, 2017">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3 partner-box">
+                                <a target="_blank" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html">
+                                    <img src="img/TC_2016.jpg" alt="TripAdvisor award badge, 2016">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3 partner-box">
+                               <a target="_blank" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html">
+                                    <img src="img/TC_2015.jpg" alt="TripAdvisor award badge, 2015">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3 partner-box">
+                               <a target="_blank" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html">
+                                    <img src="img/TC_2014.jpg" alt="TripAdvisor award badge, 2014">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3 partner-box">
+                               <a target="_blank" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html">
+                                    <img src="img/TC_2013.jpg" alt="TripAdvisor award badge, 2013">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3 partner-box">
+                               <a target="_blank" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html">
+                                    <img src="img/TC_2012.jpg" alt="TripAdvisor award badge, 2012">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="left carousel-control" href="#ourPartners" data-slide="prev"><i class="fa fa-chevron-left icon-prev"></i></a>
+                    <a class="right carousel-control" href="#ourPartners" data-slide="next"><i class="fa fa-chevron-right icon-next"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Partners block end -->
+
+<!-- Footer start -->
+<footer class="main-footer clearfix">
+    <div class="container">
+        <!-- Footer info-->
+        <div class="footer-info">
+            <div class="row">
+                <!-- About us -->
+                <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
+                    <div class="footer-item">
+                        <div class="main-title-2">
+                            <h1>Contact Us</h1>
+                        </div>
+                        <ul class="personal-info">
+                            <li>
+                                <i class="fa fa-map-marker"></i>
+                                <a target="_blank" href="https://www.google.com/maps/search/?api=1&query=almondyinn">Address: 25 Pelham Street, Newport, RI 02840
+                            </li>
+                            <li>
+                                <i class="fa fa-envelope"></i>
+                                Email: <a href="mailto:info@AlmondyInn.com">info@AlmondyInn.com</a>
+                            </li>
+                            <li>
+                                <i class="fa fa-phone"></i>
+                                Phone: <a href="tel:+14018487202">+1 (401) 848-7202</a>
+                            </li>
+                            <li>
+                                <i class="fa fa-phone"></i>
+                                US TollFree: <a href="tel:+18004786155">+1 (800) 478-6155</a>
+                            </li>
+							
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-6 col-xs-12">
+                    <div class="footer-item">
+                        <div class="main-title-2">
+                            <h1>Booking</h1>
+                        </div>
+                        <ul class="links">
+                            <li>
+                                <a href="rooms.html">Rooms & Suites</a>
+                            </li>
+                            <li>
+                                <a href="https://cloud.threshold360.com/locations/7837788?cta_label=&cta_url=&analyticsSource=websiteBottomBar">Virtual Tour</a>
+                            </li>
+                            <li>
+                                <a href="index.html#packages">Packages</a>
+                            </li>
+                            <li>
+                                <a href="index.html#facilities">Our Facilities</a>
+                            </li>
+                            <li>
+                                <a href="https://secure.webrez.com/hotel/2029?rc_id=14909">Booking</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-6 col-xs-12">
+                    <div class="footer-item">
+                        <div class="main-title-2">
+                            <h1>About</h1>
+                        </div>
+                        <ul class="links">
+                            
+                            <li>
+                                <a href="index.html#innkeepers">Our Innkeepers</a>
+                            </li>
+                            <li>
+                                 <a href="https://secure.webrez.com/hotel/2029?rc_id=14909">Booking</a>
+                            </li>
+                            <li>
+                                <a href="index.html#specialevents">Special Events</a>
+                            </li>
+                            <li>
+                                <a href="gallery.html">Gallery</a>
+                            </li>
+                            <li>
+                                <a href="index.html#contactus">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
+                    <div class="footer-item newsletter">
+                        <div class="main-title-2">
+                            <h1>Specials</h1>
+                        </div>
+                        <div class="newsletter-inner">
+                            <p>Put your email adress below to periodically receive our special discounts and events calendar. No worries - We will never sell your address or spam you.</p>
+                            <form class="form-inline" action="#" method="GET">
+                                <input type="email" class="form-control" id="email" placeholder="Your Email">
+                                <button  id="submit" type="submit" class="btn btn-small"><i class="fa fa-paper-plane"></i></button>
+                            </form>
+                            <div id="form-response"></div>
+					  
+					<br/>
+					</div>  
+                        </div>
+                         
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Footer end -->
+<!-- Copy right start -->
+<div class="copy-right">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 col-md-6">
+               <p> &copy;  2027 Almondy Inn. All Rights Reserved.</p>
+            </div>
+            <div class="col-lg-6 col-md-6">
+                <div class="clearfix"></div>
+                <ul class="social-list">
+                    <li><a target="_blank" href="https://twitter.com/AlmondyInn" class="twitter-bg"><i class="fa fa-twitter"></i></a></li>
+                    <li><a target="_blank" href="https://www.facebook.com/almondyinn" class="facebook-bg"><i class="fa fa-facebook"></i></a></li>
+                    <li><a target="_blank" href="https://www.instagram.com/almondyinn/" class="rss-bg"><i class="fa fa-instagram"></i></a></li>
+                    <li><a target="_blank" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html" class="google-bg"><i class="fa fa-tripadvisor"></i></a></li>
+                    
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Copy end right-->
+
+<script  src="js/jquery-3.7.1.min.js"></script>
+<script  src="js/bootstrap.min.js"></script>
+<script  src="js/bootstrap-submenu.js"></script>
+<script  src="js/jquery.mb.YTPlayer.js"></script>
+<script  src="js/wow.min.js"></script>
+<script  src="js/bootstrap-select.min.js"></script>
+<script  src="js/jquery.easing.1.3.js"></script>
+<script  src="js/jquery.scrollUp.js"></script>
+<script  src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+<script  src="js/jquery.filterizr.js"></script>
+<script  src="js/bootstrap-datepicker.min.js"></script>
+<script  src="js/app.js"></script>
+
+<!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+<script  src="js/ie10-viewport-bug-workaround.js"></script>
+<!-- Custom javascript -->
+
+<script  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyARwNuPVjwA4qves-CRjnxj3PwPvX--czw"></script>
+<script>
+    function LoadMap(propertes) {
+        var defaultLat = 41.48646256098724;
+        var defaultLng = -71.31419672256933;
+        var mapOptions = {
+            center: new google.maps.LatLng(defaultLat, defaultLng),
+            zoom: 15,
+            scrollwheel: false,
+            styles: [
+                {
+                    featureType: "administrative",
+                    elementType: "labels",
+                    stylers: [
+                        {visibility: "off"}
+                    ]
+                },
+                {
+                    featureType: "water",
+                    elementType: "labels",
+                    stylers: [
+                        {visibility: "off"}
+                    ]
+                },
+                {
+                    featureType: 'poi.business',
+                    stylers: [{visibility: 'off'}]
+                },
+                {
+                    featureType: 'transit',
+                    elementType: 'labels.icon',
+                    stylers: [{visibility: 'off'}]
+                },
+            ]
+        };
+        var map = new google.maps.Map(document.getElementById("map"), mapOptions);
+        var infoWindow = new google.maps.InfoWindow();
+        var myLatlng = new google.maps.LatLng(41.48602, -71.31418);
+
+        var marker = new google.maps.Marker({
+            position: myLatlng,
+            map: map
+        });
+        (function (marker) {
+            google.maps.event.addListener(marker, "click", function (e) {
+                infoWindow.setContent("" +
+                  "<div class='map-edu contact-map-content'>" +
+                        "<div class='map-content'>" +
+                        "<p class='address'>ALMONDY INN, 25 Pelham Street, Newport, RI 02840 </p>" +
+                        "<ul class='map-edu-list'> " +
+                        "<li><i class='fa fa-phone'></i>  +1 401 848 7202</li> " +
+                        "<li><i class='fa fa-envelope'></i>  info@AlmondyInn.com</li> " +
+                        "<li><a href='index.html'><i class='fa fa-globe'></i> http://AlmondyInn.com</li></a> " +
+                        "</ul>" +
+                        "</div>" +
+                        "</div>");
+                infoWindow.open(map, marker);
+            });
+        })(marker);
+    }
+    LoadMap();
+</script>
+
+</body>
+</html>
