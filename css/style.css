@@ -6582,3 +6582,33 @@ span.round-tab:hover i {
     width:100%;
     position:absolute;
 }
+/* Homepage hero: remove the grey band under the main picture.
+   Desktop: let the slide be as tall as the picture itself.
+   Phones and tablets: fixed height, picture fills it, darker overlay keeps the text readable. */
+.banner .item {
+    height: auto;
+}
+@media (max-width: 991px) {
+    .banner .item {
+        height: 540px;
+    }
+    .banner .item img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+    .banner .banner-slider-inner {
+        background-color: rgba(0, 0, 0, 0.35);
+    }
+}
+
+/* Tighter gap between the hero picture and the Welcome section */
+.banner + .hotel-alpha {
+    padding-top: 50px;
+}
+@media (max-width: 767px) {
+    .banner + .hotel-alpha {
+        padding-top: 30px;
+    }
+}
