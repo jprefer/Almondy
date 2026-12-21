@@ -4171,6 +4171,7 @@ blockquote {
     background: #ececec;
     box-shadow: 1px 2px 3px 0 rgb(0 0 0 / 40%);
     margin-bottom: 15px;
+    object-fit: cover;
 }
 
 /** HOTEL ALPHA AREA START **/
