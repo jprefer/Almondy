@@ -70,7 +70,9 @@ nav details ul a{padding:9px 16px}
 .scores strong{display:block;font-size:2rem;line-height:1.2;color:var(--wine);margin-bottom:6px}
 .video{position:relative;aspect-ratio:16/9;max-width:820px;margin:48px auto 0;background:#000}
 .video button,.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.video button{background:var(--wine);color:#fff;font:700 18px Mulish,sans-serif;cursor:pointer}
+.video button{background:#000;cursor:pointer;overflow:hidden}
+.video button img{width:100%;height:100%;object-fit:cover}
+.video button span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:54px;line-height:54px;border-radius:12px;background:var(--wine);color:#fff;font-size:24px}
 
 .room{display:grid;margin-top:48px}
 .room img{width:100%;aspect-ratio:3/2;object-fit:cover}
@@ -198,7 +200,7 @@ footer p{margin-bottom:8px}
     </div>
     <div><img src="img/new/parlor-600.webp" srcset="img/new/parlor-400.webp 400w, img/new/parlor-600.webp 600w" sizes="(min-width: 800px) 50vw, 100vw" width="600" height="400" alt="Striped settee in the bay window of the inn parlor" class="" loading="lazy" decoding="async"></div>
   </div>
-  <div class="video"><button type="button" data-yt="KA67oaVg_ck">&#9654; Play the video tour of the inn</button></div>
+  <div class="video"><button type="button" data-yt="KA67oaVg_ck" aria-label="Play the video tour of the inn"><img src="https://i.ytimg.com/vi/KA67oaVg_ck/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" onerror="this.onerror=null;this.src=this.src.replace('maxres','hq')"><span aria-hidden="true">&#9654;</span></button></div>
 </div>
 </section>
 
@@ -261,7 +263,7 @@ footer p{margin-bottom:8px}
 <section class="band" id="food">
 <div class="wrap">
   <h2>Our Food &amp; Drink</h2>
-  <div class="three"><div><img src="img/new/f-breakfast-600.webp" srcset="img/new/f-breakfast-360.webp 360w, img/new/f-breakfast-600.webp 600w" sizes="(min-width: 800px) 30vw, 100vw" width="600" height="400" alt="Individual baked eggs in small skillets" class="" loading="lazy" decoding="async">
+  <div class="three"><div><img src="img/new/f-breakfast-480.webp" srcset="img/new/f-breakfast-360.webp 360w, img/new/f-breakfast-480.webp 480w" sizes="(min-width: 800px) 30vw, 100vw" width="480" height="320" alt="Lemon pancakes with blueberries" class="" loading="lazy" decoding="async">
 <h3>Daily Breakfast</h3><p class="when">8:30 to 10:00 am</p><p>Every morning enjoy a freshly cooked served breakfast.</p></div><div><img src="img/new/f-cookies-360.webp" srcset="img/new/f-cookies-360.webp 360w" sizes="(min-width: 800px) 30vw, 100vw" width="360" height="240" alt="Plate of chocolate chip cookies" class="" loading="lazy" decoding="async">
 <h3>Fresh Baked Cookies</h3><p class="when">2:00 pm</p><p>Every day is a treat with fresh baked cookies, hot from the oven.</p></div><div><img src="img/new/f-wine-600.webp" srcset="img/new/f-wine-360.webp 360w, img/new/f-wine-600.webp 600w" sizes="(min-width: 800px) 30vw, 100vw" width="600" height="400" alt="Wine glasses, roses and a cheese tray" class="" loading="lazy" decoding="async">
 <h3>Wine &amp; Cheese</h3><p class="when">5:00 to 6:00 pm</p><p>Join us for our guest favorite wine and cheese hour.</p></div></div>
@@ -312,16 +314,15 @@ footer p{margin-bottom:8px}
   <div>
     <h2>Packages</h2>
     <p>Add some spice to your stay. Package prices are added to your room rate, plus tax. Call us at <a href="tel:+14018487202">(401) 848-7202</a>.</p>
-    <ul class="list packs"><li><div><strong>Just Because Package I</strong><p>French champagne, a dozen roses, chocolates and 2 cupcakes.</p></div><span>$175</span></li><li><div><strong>Just Because Package II</strong><p>Sparkling wine, a dozen roses, chocolates and 2 cupcakes.</p></div><span>$125</span></li><li><div><strong>Just Because Package III</strong><p>Sparkling wine and a dozen roses.</p></div><span>$75</span></li><li><div><strong>Happy Birthday Package</strong><p>French champagne, roses, chocolate and 2 cupcakes, or customize your options.</p></div><span>Call us</span></li><li><div><strong>Elopement Package</strong><p>Elegant bed and breakfast, stunning architecture and a romantic history make Newport the place to say "I do."</p></div><span>Call us</span></li><li><div><strong>Family &amp; Friends Private Retreat</strong><p>All 6 rooms, up to 14 guests, your own event planner, your own menu and entertainment, personalized happy hour.</p></div><span>Subject to availability</span></li></ul>
+    <ul class="list packs"><li><div><strong>Just Because Package I</strong><p>French champagne, a dozen roses, chocolates and 2 cupcakes.</p></div><span>$175</span></li><li><div><strong>Just Because Package II</strong><p>Sparkling wine, a dozen roses, chocolates and 2 cupcakes.</p></div><span>$125</span></li><li><div><strong>Just Because Package III</strong><p>Sparkling wine and a dozen roses.</p></div><span>$75</span></li><li><div><strong>Happy Birthday Package</strong><p>French champagne, roses, chocolate and 2 cupcakes, or customize your options.</p></div><span>Call us</span></li><li><div><strong>Elopement Package</strong><p>Elegant bed and breakfast, stunning architecture and a romantic history make Newport the place to say "I do."</p></div><span>Call us</span></li><li><div><strong>Family &amp; Friends Private Retreat</strong><p>All 6 rooms, up to 16 guests, your own event planner, your own menu and entertainment, personalized happy hour.</p></div><span>Subject to availability</span></li></ul>
   </div>
   <div id="specialevents">
     <h2>Special Events</h2>
-    <img src="img/new/events-555.webp" srcset="img/new/events-480.webp 480w, img/new/events-555.webp 555w" sizes="(min-width: 800px) 45vw, 100vw" width="555" height="391" alt="Friends toasting with red wine" class="" loading="lazy" decoding="async">
+    <img src="img/new/events-480.webp" srcset="img/new/events-360.webp 360w, img/new/events-480.webp 480w" sizes="(min-width: 800px) 45vw, 100vw" width="480" height="320" alt="Champagne flutes with raspberries and rosemary" class="" loading="lazy" decoding="async">
     <ul class="list">
       <li>C-suite meetings and incentive programs</li>
-      <li>Buy-outs for weddings and special holidays, sleeping up to 14</li>
+      <li>Buy-outs for weddings and special holidays, sleeping up to 16</li>
       <li>Catering and meeting space</li>
-      <li>On-site event planners with 20 years of experience</li>
     </ul>
     <p style="margin-top:20px"><a class="btn" href="mailto:innkeepers@almondyinn.com?subject=Event%20at%20the%20Almondy%20Inn">Plan your event</a></p>
   </div>
@@ -332,7 +333,7 @@ footer p{margin-bottom:8px}
 <div class="wrap">
   <h2>Latest from the Inn</h2>
   <p><a href="https://www.facebook.com/almondyinn">Facebook</a> &nbsp; <a href="https://www.instagram.com/almondyinn/">Instagram</a></p>
-  <div id="fb"><div class="fb-page" data-href="https://www.facebook.com/almondyinn" data-tabs="timeline" data-width="500" data-height="600" data-small-header="true" data-adapt-container-width="true" data-show-facepile="false"></div></div>
+  <div id="fb"><div class="fb-page" data-href="https://www.facebook.com/almondyinn" data-tabs="timeline" data-width="500" data-height="1100" data-small-header="true" data-adapt-container-width="true" data-show-facepile="false"></div></div>
 </div>
 </section>
 
