@@ -134,8 +134,166 @@ footer p{margin-bottom:8px}
  .dock .call{border:2px solid var(--wine);font-weight:700;text-decoration:none;padding:12px 22px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.faq{max-width:780px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:700;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--wine);font-size:1.4em;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding:0 0 18px;color:var(--grey);max-width:38em}
+.faq-more{margin-top:24px}
 </style>
 <script>document.documentElement.className='js'</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BedAndBreakfast",
+   "@id": "https://almondyinn.com/#inn",
+   "name": "The Almondy Inn",
+   "url": "https://almondyinn.com/",
+   "description": "An 1890s Victorian bed and breakfast in downtown Newport, Rhode Island, with six guestrooms and suites and breakfast included.",
+   "image": "https://almondyinn.com/img/new/front-1920.webp",
+   "logo": "https://almondyinn.com/img/new/logo-132.webp",
+   "telephone": "+1-401-848-7202",
+   "email": "innkeepers@almondyinn.com",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "25 Pelham Street",
+    "addressLocality": "Newport",
+    "addressRegion": "RI",
+    "postalCode": "02840",
+    "addressCountry": "US"
+   },
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=Almondy+Inn+25+Pelham+Street+Newport+RI",
+   "numberOfRooms": 6,
+   "checkinTime": "15:00",
+   "checkoutTime": "11:00",
+   "petsAllowed": false,
+   "smokingAllowed": false,
+   "foundingDate": "2001",
+   "amenityFeature": [
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Breakfast included",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Free parking",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Free Wi-Fi",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Flat screen TV",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Wine and cheese hour",
+     "value": true
+    }
+   ],
+   "sameAs": [
+    "https://www.facebook.com/almondyinn",
+    "https://www.instagram.com/almondyinn/",
+    "https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What time is check-in and check-out?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check-in is between 3:00 and 7:00 pm, and check-out is 11:00 am. If you expect to arrive after 7:00 pm, please arrange it with us ahead of time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is breakfast included?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We serve a freshly cooked breakfast every morning from 8:30 to 10:00, with fresh baked cookies at 2:00 pm and wine and cheese from 5:00 to 6:00 pm."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there parking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, free off-street parking at the inn, one car per room."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How far are you from the harbor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We are in downtown Newport at 25 Pelham Street, just steps from Bannister's and Bowen's Wharfs, and within walking distance of most restaurants, shops and attractions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many rooms do you have?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Six guestrooms and suites, all with private en-suite bathrooms, most with Jacuzzi baths."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are children welcome?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We are not able to accommodate children under 13."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you allow pets or smoking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No pets, and no smoking in the inn."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a minimum stay?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Weekends require two nights. Holidays and festival weekends require three nights. High season also has a two-night minimum, with some exceptions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is your cancellation policy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cancel at least 14 days before arrival for a refund, less a $25 fee. Cancellations within 14 days of arrival, early departures and no-shows are not refunded."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we book the whole inn?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Buy-outs for weddings and special holidays sleep up to 16. Email innkeepers@almondyinn.com to plan yours."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -348,6 +506,22 @@ footer p{margin-bottom:8px}
     <iframe title="Map showing the Almondy Inn at 25 Pelham Street" src="https://www.google.com/maps?q=Almondy+Inn,+25+Pelham+Street,+Newport,+RI+02840&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     <div id="weather"><a target="_blank" rel="noopener" class="weatherwidget-io" href="https://forecast7.com/en/41d49n71d31/newport/?unit=us" data-label_1="NEWPORT" data-label_2="WEATHER" data-theme="original">Newport weather</a></div>
   </div>
+</div>
+</section>
+<section id="faq" class="tint">
+<div class="wrap faq">
+  <h2>Frequently asked questions</h2>
+    <details><summary>What time is check-in and check-out?</summary><p>Check-in is between 3:00 and 7:00 pm, and check-out is 11:00 am. If you expect to arrive after 7:00 pm, please arrange it with us ahead of time.</p></details>
+    <details><summary>Is breakfast included?</summary><p>Yes. We serve a freshly cooked breakfast every morning from 8:30 to 10:00, with fresh baked cookies at 2:00 pm and wine and cheese from 5:00 to 6:00 pm.</p></details>
+    <details><summary>Is there parking?</summary><p>Yes, free off-street parking at the inn, one car per room.</p></details>
+    <details><summary>How far are you from the harbor?</summary><p>We are in downtown Newport at 25 Pelham Street, just steps from Bannister's and Bowen's Wharfs, and within walking distance of most restaurants, shops and attractions.</p></details>
+    <details><summary>How many rooms do you have?</summary><p>Six guestrooms and suites, all with private en-suite bathrooms, most with Jacuzzi baths.</p></details>
+    <details><summary>Are children welcome?</summary><p>We are not able to accommodate children under 13.</p></details>
+    <details><summary>Do you allow pets or smoking?</summary><p>No pets, and no smoking in the inn.</p></details>
+    <details><summary>Is there a minimum stay?</summary><p>Weekends require two nights. Holidays and festival weekends require three nights. High season also has a two-night minimum, with some exceptions.</p></details>
+    <details><summary>What is your cancellation policy?</summary><p>Cancel at least 14 days before arrival for a refund, less a $25 fee. Cancellations within 14 days of arrival, early departures and no-shows are not refunded.</p></details>
+    <details><summary>Can we book the whole inn?</summary><p>Yes. Buy-outs for weddings and special holidays sleep up to 16. Email <a href="mailto:innkeepers@almondyinn.com">innkeepers@almondyinn.com</a> to plan yours.</p></details>
+  <p class="faq-more">More detail is on our <a href="innpolicies.html">Inn Policies</a> page.</p>
 </div>
 </section>
 </main>
