@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Almondy Inn | Bed &amp; Breakfast in Downtown Newport, RI (preview)</title>
+<link rel="shortcut icon" href="img/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:wght@600&family=Mulish:wght@400;700&display=swap">
+<style>
+:root{--wine:#6E0A1E;--gold:#FFC12B;--ink:#333;--grey:#5A5959;--line:#ECECEC;--paper:#FBFBFB}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 17px/1.65 Mulish,system-ui,sans-serif;color:var(--ink);background:#fff}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--wine)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:600;line-height:1.1}
+h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:18px}
+h3{font-size:1.7rem;margin-bottom:6px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:clamp(56px,8vw,104px) 0}
+.tint{background:var(--paper);border-block:1px solid var(--line)}
+.btn{display:inline-block;background:var(--wine);color:#fff;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:2px}
+.btn:hover{background:#520716}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:30}
+
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.logo img{width:96px}
+nav ul{display:flex;list-style:none;align-items:center;gap:2px}
+nav a,nav summary{display:block;padding:10px 8px;color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap;cursor:pointer}
+nav a:hover,nav summary:hover{color:var(--wine)}
+nav details{position:relative}
+nav summary{list-style:none}nav summary::after{content:" \25BE"}
+nav summary::-webkit-details-marker{display:none}
+nav details ul{position:absolute;top:100%;left:0;display:block;background:#fff;border:1px solid var(--line);box-shadow:0 8px 20px rgba(0,0,0,.12);min-width:250px;padding:6px 0}
+nav details ul a{padding:9px 16px}
+.book-top{padding:10px 18px}
+.menu-btn{display:none;background:none;border:1px solid var(--line);font:inherit;padding:9px 14px;color:var(--ink)}
+@media(max-width:999px){
+ .menu-btn{display:block;margin-left:auto}
+ .js nav{display:none}
+ nav{order:5;width:100%}
+ .bar{flex-wrap:wrap}
+ nav.open{display:block;max-height:70vh;overflow:auto}
+ nav ul{display:block}
+ nav a,nav summary{font-size:17px;padding:11px 4px}
+ nav details ul{position:static;box-shadow:none;border:0;padding-left:14px}
+}
+
+.hero{position:relative;min-height:min(78vh,720px);display:flex;align-items:flex-end;background:#333}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.82),rgba(0,0,0,.45) 45%,rgba(0,0,0,0) 72%)}
+.hero .wrap{position:relative;z-index:1;width:100%;color:#fff;padding-bottom:44px}
+.stars{color:var(--gold);letter-spacing:3px}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.2rem);max-width:15em;margin:4px 0 10px}
+.hero p{max-width:34em;margin-bottom:22px}
+.hero .alt{color:#fff;font-weight:700;margin-left:20px;display:inline-block;padding:12px 0}
+
+.split{display:grid;gap:48px;align-items:center}
+@media(min-width:800px){.split{grid-template-columns:1fr 1fr}}
+.split p{margin-bottom:14px;max-width:34em}
+.scores{display:flex;flex-wrap:wrap;gap:20px 56px;list-style:none;margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}
+.scores strong{display:block;font:600 2.6rem/1 Cormorant,Georgia,serif;color:var(--wine)}
+.video{position:relative;aspect-ratio:16/9;max-width:820px;margin:48px auto 0;background:#000}
+.video button,.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video button{background:var(--wine);color:#fff;font:700 18px Mulish,sans-serif;cursor:pointer}
+
+.room{display:grid;margin-top:48px}
+.room img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.room-text{padding:18px 0 0}
+.room-text p{color:var(--grey);margin-bottom:8px}
+.more{font-weight:700}
+@media(min-width:800px){
+ .room{grid-template-columns:7fr 5fr;gap:48px;align-items:center}
+ .room-text{padding:0}
+ .room:nth-of-type(even){grid-template-columns:5fr 7fr}
+ .room:nth-of-type(even) .room-photo{order:2}
+}
+
+.band{background:var(--wine);color:#fff}
+.three{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.three img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:16px}
+.when{color:var(--gold);font-weight:700}
+.amen{margin-top:48px;padding-top:28px;border-top:1px solid rgba(255,255,255,.3);max-width:60em}
+
+blockquote{max-width:24em;margin:0 auto;text-align:center;font:600 clamp(1.7rem,3.4vw,2.5rem)/1.3 Cormorant,Georgia,serif}
+cite{display:block;font:400 16px Mulish,sans-serif;color:var(--grey);margin-top:14px}
+.quotes{margin-top:56px;color:var(--grey)}
+.center{text-align:center}
+.badges{display:flex;justify-content:center;gap:20px;margin-top:32px}.badges img{width:96px;height:auto}
+
+ul.list{list-style:none}
+.list li{border-bottom:1px solid var(--line);padding:14px 0}
+.seasons a{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--grey)}
+.seasons img{width:96px;height:72px;object-fit:cover;flex:none}
+.seasons strong,.events strong{display:block;color:var(--ink)}
+.events span{color:var(--grey);font-size:15px}
+.packs li{display:flex;justify-content:space-between;gap:20px}
+.packs span{font-weight:700;color:var(--wine);text-align:right;flex:none;max-width:9em}
+.packs p{color:var(--grey);font-size:15px}
+details.all summary{cursor:pointer;font-weight:700;color:var(--wine);padding:16px 0}
+.columns{display:grid;gap:56px}
+@media(min-width:800px){.columns{grid-template-columns:1fr 1fr}}
+#fb{display:flex;justify-content:center;min-height:120px;margin-top:20px}
+
+footer{background:#333;color:#fff;padding:48px 0 110px}
+footer a{color:#fff}
+footer p{margin-bottom:8px}
+.dock{display:none}
+@media(max-width:700px){
+ .hero{display:block;min-height:0;background:var(--wine)}
+ .hero>img{position:static;height:44vh;object-position:82% 40%}
+ .hero::after{display:none}
+ .hero .wrap{padding-top:20px;padding-bottom:24px}
+ .hero .btn{display:none}
+ .book-top{display:none}
+ .hero .alt{display:block;margin:6px 0 0}
+ .dock{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:25;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+ .dock a{text-align:center}.dock .btn{flex:1}
+ .dock .call{border:2px solid var(--wine);font-weight:700;text-decoration:none;padding:12px 22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="bar">
+  <a class="logo" href="indexnew.html"><img src="img/new/logo-132.webp" srcset="img/new/logo-132.webp 132w" sizes="96px" width="132" height="77" alt="The Almondy Inn" class="" fetchpriority="high"></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main"><ul>
+    <li><a href="indexnew.html">Home</a></li>
+    <li><a href="https://cloud.threshold360.com/locations/7837788?cta_label=&cta_url=&analyticsSource=websiteTopBar">Virtual Tour</a></li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><details><summary>Special Offers</summary><ul>
+      <li><a href="valentines-getaway-newport.html">Valentine's Weekend</a></li>
+      <li><a href="st-patricks-day-newport.html">St. Patrick's Day Weekend</a></li>
+      <li><a href="newport-midweek-getaways.html">Midweek Getaways</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="newport-winter-festival.html">Newport Winter Festival</a></li>
+      <li><a href="spring-getaways-newport.html">Spring Getaways</a></li>
+      <li><a href="https://www.discovernewport.org/events/annual-events/">Newport Events Calendar</a></li>
+      <li><a href="https://secure.webrez.com/hotel/2029/giftcertificate">Gift Certificates</a></li>
+    </ul></details></li>
+    <li><a href="#specialevents">Special Events</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="innpolicies.html">Inn Policies</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+  <a class="btn book-top" href="https://secure.webrez.com/hotel/2029?rc_id=14909">Book</a>
+</div>
+</header>
+
+<main id="main">
+<div class="hero">
+  <img src="img/new/front-1920.webp" srcset="img/new/front-640.webp 640w, img/new/front-1024.webp 1024w, img/new/front-1600.webp 1600w, img/new/front-1920.webp 1920w" sizes="100vw" width="1920" height="1081" alt="Front porch and sign of the Almondy Inn at 25 Pelham Street" class="" fetchpriority="high">
+  <div class="wrap">
+    <div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+    <h1>Newport's #1 Inn on Tripadvisor, Five Years Running</h1>
+    <p>An elegant 1890's Victorian in downtown Newport, restored to its original glory.</p>
+    <a class="btn" href="https://secure.webrez.com/hotel/2029?rc_id=14909">Check availability</a>
+    <a class="alt" href="#rooms">See our six rooms</a>
+  </div>
+</div>
+
+<section id="welcome">
+<div class="wrap">
+  <div class="split">
+    <div>
+      <h2>Welcome to our Bed &amp; Breakfast</h2>
+      <p>We are just steps from Bannister's and Bowen's Wharfs on Narragansett Bay, within walking distance of Newport's many fine restaurants, antique shops, art galleries and boutiques, and near the famous Newport Mansions and island beaches.</p>
+      <p>Six elegant guestrooms and suites are uniquely decorated with fine period antiques and private en-suite bathrooms, most with Jacuzzi baths. Enjoy a bedside gas fireplace, and bay views from some rooms.</p>
+    </div>
+    <div><img src="img/new/parlor-600.webp" srcset="img/new/parlor-400.webp 400w, img/new/parlor-600.webp 600w" sizes="(min-width: 800px) 50vw, 100vw" width="600" height="400" alt="The inn parlor with fireplace and holiday tree" class="" loading="lazy" decoding="async"></div>
+  </div>
+  <ul class="scores">
+    <li><strong>9.8</strong>"Exceptional" on Expedia and Hotels.com</li>
+    <li><strong>10</strong>Location score on Booking.com</li>
+    <li><strong>2023, 2024</strong>Tripadvisor Travelers' Choice Best of the Best</li>
+  </ul>
+  <div class="video"><button type="button" data-yt="KA67oaVg_ck">&#9654; Play the video tour of the inn</button></div>
+</div>
+</section>
+
+<section id="rooms" class="tint">
+<div class="wrap">
+  <h2>Our Rooms</h2>
+  <p>Each room has its own unique personality.</p>
+  
+<article class="room">
+  <a class="room-photo" href="rooms-burgundy.html" tabindex="-1" aria-hidden="true"><img src="img/new/burgundy-750.webp" srcset="img/new/burgundy-480.webp 480w, img/new/burgundy-750.webp 750w" sizes="(min-width: 800px) 58vw, 100vw" width="750" height="500" alt="" class="" loading="lazy" decoding="async"></a>
+  <div class="room-text">
+    <h3>Burgundy Room</h3>
+    <p>King bed and queen sleeper sofa<br>First floor<br>Fireplace, TV, coffee, Wi-Fi and parking</p>
+    <a class="more" href="rooms-burgundy.html">See the Burgundy Room</a>
+  </div>
+</article>
+<article class="room">
+  <a class="room-photo" href="rooms-bluebay.html" tabindex="-1" aria-hidden="true"><img src="img/new/bluebay-750.webp" srcset="img/new/bluebay-480.webp 480w, img/new/bluebay-750.webp 750w" sizes="(min-width: 800px) 58vw, 100vw" width="750" height="500" alt="" class="" loading="lazy" decoding="async"></a>
+  <div class="room-text">
+    <h3>Blue Bay Room</h3>
+    <p>Queen bed<br>Second floor<br>Fireplace, TV, coffee, Wi-Fi and parking</p>
+    <a class="more" href="rooms-bluebay.html">See the Blue Bay Room</a>
+  </div>
+</article>
+<article class="room">
+  <a class="room-photo" href="rooms-plantation.html" tabindex="-1" aria-hidden="true"><img src="img/new/plantation-750.webp" srcset="img/new/plantation-480.webp 480w, img/new/plantation-750.webp 750w" sizes="(min-width: 800px) 58vw, 100vw" width="750" height="500" alt="" class="" loading="lazy" decoding="async"></a>
+  <div class="room-text">
+    <h3>Plantation Room</h3>
+    <p>King bed<br>Second floor<br>TV, coffee, Wi-Fi and parking</p>
+    <a class="more" href="rooms-plantation.html">See the Plantation Room</a>
+  </div>
+</article>
+<article class="room">
+  <a class="room-photo" href="rooms-sunset.html" tabindex="-1" aria-hidden="true"><img src="img/new/sunset-750.webp" srcset="img/new/sunset-480.webp 480w, img/new/sunset-750.webp 750w" sizes="(min-width: 800px) 58vw, 100vw" width="750" height="500" alt="" class="" loading="lazy" decoding="async"></a>
+  <div class="room-text">
+    <h3>Sunset Room</h3>
+    <p>Queen bed<br>Second floor<br>Fireplace, TV, coffee, Wi-Fi and parking</p>
+    <a class="more" href="rooms-sunset.html">See the Sunset Room</a>
+  </div>
+</article>
+<article class="room">
+  <a class="room-photo" href="rooms-lanai.html" tabindex="-1" aria-hidden="true"><img src="img/new/lanai-750.webp" srcset="img/new/lanai-480.webp 480w, img/new/lanai-750.webp 750w" sizes="(min-width: 800px) 58vw, 100vw" width="750" height="500" alt="" class="" loading="lazy" decoding="async"></a>
+  <div class="room-text">
+    <h3>Lanai Suite</h3>
+    <p>King bed and queen sleeper sofa<br>Second floor<br>Balcony, TV, coffee, Wi-Fi and parking</p>
+    <a class="more" href="rooms-lanai.html">See the Lanai Suite</a>
+  </div>
+</article>
+<article class="room">
+  <a class="room-photo" href="rooms-captain.html" tabindex="-1" aria-hidden="true"><img src="img/new/captain-750.webp" srcset="img/new/captain-480.webp 480w, img/new/captain-750.webp 750w" sizes="(min-width: 800px) 58vw, 100vw" width="750" height="500" alt="" class="" loading="lazy" decoding="async"></a>
+  <div class="room-text">
+    <h3>Captain's Quarters</h3>
+    <p>King bedroom, queen bedroom and queen sofa<br>Third floor<br>Balcony, TV, coffee, Wi-Fi and parking</p>
+    <a class="more" href="rooms-captain.html">See the Captain's Quarters</a>
+  </div>
+</article>
+</div>
+</section>
+
+<section class="band" id="food">
+<div class="wrap">
+  <h2>Our Food &amp; Drink</h2>
+  <div class="three"><div><img src="img/new/f-breakfast-600.webp" srcset="img/new/f-breakfast-360.webp 360w, img/new/f-breakfast-600.webp 600w" sizes="(min-width: 800px) 30vw, 100vw" width="600" height="400" alt="Individual baked eggs in small skillets" class="" loading="lazy" decoding="async">
+<h3>Daily Breakfast</h3><p class="when">8:30 to 10:00 am</p><p>Every morning enjoy a freshly cooked served breakfast.</p></div><div><img src="img/new/f-cookies-360.webp" srcset="img/new/f-cookies-360.webp 360w" sizes="(min-width: 800px) 30vw, 100vw" width="360" height="240" alt="Plate of chocolate chip cookies" class="" loading="lazy" decoding="async">
+<h3>Fresh Baked Cookies</h3><p class="when">2:00 pm</p><p>Every day is a treat with fresh baked cookies, hot from the oven.</p></div><div><img src="img/new/f-wine-600.webp" srcset="img/new/f-wine-360.webp 360w, img/new/f-wine-600.webp 600w" sizes="(min-width: 800px) 30vw, 100vw" width="600" height="400" alt="Wine glasses, roses and a cheese tray" class="" loading="lazy" decoding="async">
+<h3>Wine &amp; Cheese</h3><p class="when">5:00 to 6:00 pm</p><p>Join us for our guest favorite wine and cheese hour.</p></div></div>
+  <p class="amen">Also included: free parking at the inn, free high speed Wi-Fi, flat screen TVs, robes, and help from our concierge and event planning team. We are in the center of Newport, within walking distance of most attractions and restaurants.</p>
+</div>
+</section>
+
+<section id="reviews">
+<div class="wrap">
+  <blockquote>"We loved our stay! The house was crisp and clean. The breakfast was really gourmet and fantastic, both days."<cite>Diane J</cite></blockquote>
+  <div class="three quotes">
+    <p>"Location was amazing! Could walk everywhere, parked car and never used it until we checked out!"<cite>Lorraine M</cite></p>
+    <p>"The house is beautiful and the location is perfect for exploring, restaurants and the harbor!"<cite>Brooke</cite></p>
+    <p>"The room was beautiful, clean, and had little extra amenities as well!"<cite>Kaitlin M</cite></p>
+  </div>
+  <p class="center"><a class="more" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html">Read more reviews on Tripadvisor</a></p>
+  <div class="badges">
+    <img src="https://static.tacdn.com/img2/travelers_choice/widgets/tchotel_2026_L.png" alt="Tripadvisor Travelers' Choice 2026" width="96" height="96" loading="lazy">
+    <img src="https://static.tacdn.com/img2/travelers_choice/widgets/tchotel_2025_L.png" alt="Tripadvisor Travelers' Choice 2025" width="96" height="96" loading="lazy">
+  </div>
+</div>
+</section>
+
+<section class="tint" id="seasons">
+<div class="wrap columns">
+  <div>
+    <h2>Newport in every season</h2>
+    <ul class="list seasons"><li><a href="valentines-getaway-newport.html"><img src="img/new/s-val-320.webp" srcset="img/new/s-val-160.webp 160w, img/new/s-val-320.webp 320w" sizes="96px" width="320" height="213" alt="" class="" loading="lazy" decoding="async">
+<span><strong>Valentine's Weekend</strong>Feb 12 to 15</span></a></li><li><a href="newport-winter-festival.html"><img src="img/new/s-winter-320.webp" srcset="img/new/s-winter-160.webp 160w, img/new/s-winter-320.webp 320w" sizes="96px" width="320" height="213" alt="" class="" loading="lazy" decoding="async">
+<span><strong>Newport Winter Festival</strong>Feb 12 to 21</span></a></li><li><a href="st-patricks-day-newport.html"><img src="img/new/s-pat-320.webp" srcset="img/new/s-pat-160.webp 160w, img/new/s-pat-320.webp 320w" sizes="96px" width="320" height="320" alt="" class="" loading="lazy" decoding="async">
+<span><strong>St. Patrick's Day Weekend</strong>Mar 12 to 14</span></a></li><li><a href="spring-getaways-newport.html"><img src="img/new/s-spring-320.webp" srcset="img/new/s-spring-160.webp 160w, img/new/s-spring-320.webp 320w" sizes="96px" width="320" height="320" alt="" class="" loading="lazy" decoding="async">
+<span><strong>Spring Getaways</strong>April and May</span></a></li><li><a href="newport-midweek-getaways.html"><img src="img/new/s-mid-320.webp" srcset="img/new/s-mid-160.webp 160w, img/new/s-mid-320.webp 320w" sizes="96px" width="320" height="320" alt="" class="" loading="lazy" decoding="async">
+<span><strong>Midweek Getaways</strong>Sunday to Thursday</span></a></li></ul>
+  </div>
+  <div>
+    <h2>2027 Newport Events</h2>
+    <ul class="list events"><li><strong>Newport Burger Bender</strong><span>Feb 12 - 21, 2027, Participating Restaurants</span></li><li><strong>Newport Winter Festival</strong><span>Feb 12 - 21, 2027, Across Newport, Ri</span></li><li><strong>St. Patrick's Day Parade</strong><span>March 13, 2027, Thames Street</span></li><li><strong>Newport Daffodil Days</strong><span>April 1 - 30, 2027, Across Newport, Ri</span></li></ul>
+    <details class="all"><summary>Show all 18 events</summary><ul class="list events"><li><strong>Daffodil Days at Blithewold</strong><span>Late March - Early May, 2027 (Dates TBA), Blithewold Mansion</span></li><li><strong>Newport Oyster &Amp; Chowder Festival</strong><span>May 22 - 23, 2027, Bowens Wharf</span></li><li><strong>Rogue Island Comedy Festival (Spring)</strong><span>May 27 - 31, 2027, Multiple Locations</span></li><li><strong>Newport International Polo Series</strong><span>June 5 - Sept 25, 2027, Newport Polo Grounds</span></li><li><strong>Newport Flower Show</strong><span>June 18 - 20, 2027, Rosecliff</span></li><li><strong>Newport Pride</strong><span>June 26, 2027, Around Newport</span></li><li><strong>Newport Classical Music Festival</strong><span>July 1, 2027 - July 18, 2027, In &Amp; Around Newport</span></li><li><strong>Hall Of Fame Open</strong><span>July 4, 2027 - July 11, 2027, Int'l Tennis Hall Of Fame</span></li><li><strong>Newport Folk Festival</strong><span>July 23, 2027 - July 25, 2027, Fort Adams</span></li><li><strong>Newport Jazz Festival</strong><span>July 30, 2027 - Aug 1, 2027, Fort Adams</span></li><li><strong>International Boat Show</strong><span>Sept 16, 2027 - Sept 19, 2027, Newport Yachting Center</span></li><li><strong>Wine &Amp; Food Festival</strong><span>Sept 17, 2027 - Sept 19, 2027, Rosecliff</span></li><li><strong>Audrain’s Motor Week</strong><span>Sept 30, 2027 - Oct 4, 2027, Around Newport</span></li><li><strong>Rogue Island Comedy Festival (Fall)</strong><span>Oct 7 - 11, 2027, Multiple Locations</span></li></ul></details>
+  </div>
+</div>
+</section>
+
+<section id="packages">
+<div class="wrap columns">
+  <div>
+    <h2>Packages</h2>
+    <p>Add some spice to your stay. Package prices are added to your room rate, plus tax. Call us at <a href="tel:+14018487202">(401) 848-7202</a>.</p>
+    <ul class="list packs"><li><div><strong>Just Because Package I</strong><p>French champagne, a dozen roses, chocolates and 2 cupcakes.</p></div><span>$175</span></li><li><div><strong>Just Because Package II</strong><p>Sparkling wine, a dozen roses, chocolates and 2 cupcakes.</p></div><span>$125</span></li><li><div><strong>Just Because Package III</strong><p>Sparkling wine and a dozen roses.</p></div><span>$75</span></li><li><div><strong>Happy Birthday Package</strong><p>French champagne, roses, chocolate and 2 cupcakes, or customize your options.</p></div><span>Call us</span></li><li><div><strong>Elopement Package</strong><p>Elegant bed and breakfast, stunning architecture and a romantic history make Newport the place to say "I do."</p></div><span>Call us</span></li><li><div><strong>Family &amp; Friends Private Retreat</strong><p>All 6 rooms, up to 14 guests, your own event planner, your own menu and entertainment, personalized happy hour.</p></div><span>Subject to availability</span></li></ul>
+  </div>
+  <div id="specialevents">
+    <h2>Special Events</h2>
+    <img src="img/new/events-555.webp" srcset="img/new/events-480.webp 480w, img/new/events-555.webp 555w" sizes="(min-width: 800px) 45vw, 100vw" width="555" height="391" alt="Friends toasting with red wine" class="" loading="lazy" decoding="async">
+    <ul class="list">
+      <li>C-suite meetings and incentive programs</li>
+      <li>Buy-outs for weddings and special holidays, sleeping up to 14</li>
+      <li>Catering and meeting space</li>
+      <li>On-site event planners with 20 years of experience</li>
+    </ul>
+    <p style="margin-top:20px"><a class="btn" href="mailto:innkeepers@almondyinn.com?subject=Event%20at%20the%20Almondy%20Inn">Plan your event</a></p>
+  </div>
+</div>
+</section>
+
+<section class="tint center" id="latest">
+<div class="wrap">
+  <h2>Latest from the Inn</h2>
+  <p><a href="https://www.facebook.com/almondyinn">Facebook</a> &nbsp; <a href="https://www.instagram.com/almondyinn/">Instagram</a></p>
+  <div id="fb"><div class="fb-page" data-href="https://www.facebook.com/almondyinn" data-tabs="timeline" data-width="500" data-height="600" data-small-header="true" data-adapt-container-width="true" data-show-facepile="false"></div></div>
+</div>
+</section>
+
+<section id="contact" class="center">
+<div class="wrap">
+  <h2>Contact Us</h2>
+  <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Almondy+Inn+25+Pelham+Street+Newport+RI">25 Pelham Street, Newport, RI 02840</a></p>
+  <p><a href="tel:+14018487202">+1 (401) 848-7202</a> &nbsp; Toll free <a href="tel:+18004786155">(800) 478-6155</a></p>
+  <p style="margin-bottom:24px"><a href="mailto:innkeepers@almondyinn.com">innkeepers@almondyinn.com</a></p>
+  <a class="btn" href="https://secure.webrez.com/hotel/2029?rc_id=14909">Check availability</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap center">
+  <p><a href="rooms.html">Rooms &amp; Suites</a> &nbsp; <a href="gallery.html">Gallery</a> &nbsp; <a href="innpolicies.html">Inn Policies</a> &nbsp; <a href="https://secure.webrez.com/hotel/2029/giftcertificate">Gift Certificates</a></p>
+  <p>&copy; 2027 Almondy Inn. All Rights Reserved.</p>
+</div>
+</footer>
+
+<div class="dock"><a class="call" href="tel:+14018487202">Call</a><a class="btn" href="https://secure.webrez.com/hotel/2029?rc_id=14909">Check availability</a></div>
+
+<script>
+(function(){
+  var btn=document.querySelector('.menu-btn'),nav=document.getElementById('menu'),drop=nav.querySelector('details');
+  function setMenu(o){nav.classList.toggle('open',o);btn.setAttribute('aria-expanded',o)}
+  btn.onclick=function(){setMenu(!nav.classList.contains('open'))};
+  document.addEventListener('click',function(e){
+    if(drop.open&&!drop.contains(e.target))drop.open=false;
+    if(e.target.closest('nav a')){setMenu(false);drop.open=false}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){setMenu(false);drop.open=false}});
+  document.querySelector('[data-yt]').onclick=function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+this.dataset.yt+'?autoplay=1';
+    f.title='Video tour of the Almondy Inn';f.allow='autoplay; fullscreen';f.allowFullscreen=true;
+    this.replaceWith(f);
+  };
+  // Facebook is heavy, so it only loads when a visitor gets close to it.
+  function loadFb(){
+    var s=document.createElement('script');s.src='https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0';
+    s.async=true;s.crossOrigin='anonymous';document.body.appendChild(s);
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();loadFb()}},{rootMargin:'300px'});
+    io.observe(document.getElementById('fb'));
+  }else loadFb();
+})();
+</script>
+</body>
+</html>
