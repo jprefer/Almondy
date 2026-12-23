@@ -63,8 +63,11 @@ nav details ul a{padding:9px 16px}
 .split{display:grid;gap:48px;align-items:center}
 @media(min-width:800px){.split{grid-template-columns:1fr 1fr}}
 .split p{margin-bottom:14px;max-width:34em}
-.scores{display:flex;flex-wrap:wrap;gap:20px 56px;list-style:none;margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}
-.scores strong{display:block;font:600 2.6rem/1 Cormorant,Georgia,serif;color:var(--wine)}
+#number-one h2{max-width:18em;margin-inline:auto}
+.lead{max-width:40em;margin:0 auto;color:var(--grey)}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;list-style:none;max-width:640px;margin:32px auto 0}
+.scores li{border:1px solid var(--wine);border-radius:4px;padding:18px 8px;font-size:14px;line-height:1.4;background:#fff}
+.scores strong{display:block;font-size:2rem;line-height:1.2;color:var(--wine);margin-bottom:6px}
 .video{position:relative;aspect-ratio:16/9;max-width:820px;margin:48px auto 0;background:#000}
 .video button,.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .video button{background:var(--wine);color:#fff;font:700 18px Mulish,sans-serif;cursor:pointer}
@@ -166,12 +169,24 @@ footer p{margin-bottom:8px}
   <img src="img/new/front-1920.webp" srcset="img/new/front-640.webp 640w, img/new/front-1024.webp 1024w, img/new/front-1600.webp 1600w, img/new/front-1920.webp 1920w" sizes="100vw" width="1920" height="1081" alt="Front porch and sign of the Almondy Inn at 25 Pelham Street" class="" fetchpriority="high">
   <div class="wrap">
     <div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-    <h1>Newport's #1 Inn on Tripadvisor, Five Years Running</h1>
+    <h1>Welcome to The Almondy Inn</h1>
     <p>An elegant 1890's Victorian in downtown Newport, restored to its original glory.</p>
     <a class="btn" href="https://secure.webrez.com/hotel/2029?rc_id=14909">Check availability</a>
     <a class="alt" href="#rooms">See our six rooms</a>
   </div>
 </div>
+
+<section id="number-one" class="tint center">
+<div class="wrap">
+  <h2>Newport's #1 Inn on Tripadvisor, Five Years Running</h2>
+  <p class="lead">Five years in a row, guests have ranked the Almondy Inn the number one inn in Newport on Tripadvisor. Guests rate us 9.8 out of 10, "Exceptional," on Expedia and Hotels.com, and on Booking.com our location earns a perfect 10. We were also named a Tripadvisor Travelers&rsquo; Choice Best of the Best in 2023 and 2024.</p>
+  <ul class="scores">
+    <li><strong>#1</strong>Inn in Newport on Tripadvisor, 5 years running</li>
+    <li><strong>9.8</strong>Exceptional on Expedia and Hotels.com</li>
+    <li><strong>10</strong>Location score on Booking.com</li>
+  </ul>
+</div>
+</section>
 
 <section id="welcome">
 <div class="wrap">
@@ -183,11 +198,6 @@ footer p{margin-bottom:8px}
     </div>
     <div><img src="img/new/parlor-600.webp" srcset="img/new/parlor-400.webp 400w, img/new/parlor-600.webp 600w" sizes="(min-width: 800px) 50vw, 100vw" width="600" height="400" alt="Striped settee in the bay window of the inn parlor" class="" loading="lazy" decoding="async"></div>
   </div>
-  <ul class="scores">
-    <li><strong>9.8</strong>"Exceptional" on Expedia and Hotels.com</li>
-    <li><strong>10</strong>Location score on Booking.com</li>
-    <li><strong>2023, 2024</strong>Tripadvisor Travelers' Choice Best of the Best</li>
-  </ul>
   <div class="video"><button type="button" data-yt="KA67oaVg_ck">&#9654; Play the video tour of the inn</button></div>
 </div>
 </section>
