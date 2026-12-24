@@ -41,45 +41,6 @@
     <script  src="js/html5shiv.min.js"></script>
     <script  src="js/respond.min.js"></script>
     <![endif]-->
-    <!-- For Form -->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script type="text/javascript">
-        $(document).ready(function() {
-
-            $("#submit").click(function(e) {
-                e.preventDefault();
-
-                var name = $("#name").val(),
-                    email = $("#email").val(),
-                    phone = $("#phone").val(),
-                    wsource = $("#wsource").val(),
-                    desc = $("#desc").val();
-
-                $.ajax({
-                    type: "POST",
-                    url: 'https://6632bs8ve0.execute-api.us-east-1.amazonaws.com/TestAPI/contact-us',
-                    contentType: 'application/json',
-                    data: JSON.stringify({
-                        'name': name,
-                        'phone':phone,
-                        'email': email,
-                        'desc': desc,
-                        'wsource': "www.AlmondyInn.com - BurgundyRoom_EmailCapture"
-                    }),
-                    success: function(res){
-                        $('#form-response').text('Thank You Message Sent.');
-                        
-					
-                    },
-                    error: function(){
-                        $('#form-response').text('Error.');
-                    }
-                });
-
-            })
-
-        });
-    </script> 
     <!-- Begin For WebREzPro Booking Engine Standard Form-->
 <!--<script type="text/javascript" src="https://widgets.webrez.com/Javascript/embed_bookingrequest.version26.js?hotel_id=2029&format=portrait&max_adults=6&max_beds=2&date_format=mm-dd-yy&version=2"></script>-->
 <!-- End For WebREzPro Booking Engine-->
@@ -651,24 +612,6 @@ src="https://www.facebook.com/tr?id=259482429451861&ev=PageView&noscript=1"
                         </ul>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
-                    <div class="footer-item newsletter">
-                        <div class="main-title-2">
-                            <h1>Specials</h1>
-                        </div>
-                        <div class="newsletter-inner">
-                            <p>Put your email adress below to periodically receive our special discounts and events calendar. No worries - We will never sell your address or spam you.</p>
-                            <form class="form-inline" action="#" method="GET">
-                                <input type="email" class="form-control" id="email" placeholder="Your Email">
-                                <button  id="submit" type="submit" class="btn btn-small"><i class="fa fa-paper-plane"></i></button>
-                            </form>
-                            <div id="form-response"></div>
-					  
-					<br/>
-					</div>  
-                        </div>
-                         
-                    </div>
                 </div>
             </div>
         </div>
