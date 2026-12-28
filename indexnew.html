@@ -147,6 +147,10 @@ footer p{margin-bottom:8px}
 .faq details[open] summary::after{content:"\2212"}
 .faq details p{padding:0 0 18px;color:var(--grey);max-width:38em}
 .faq-more{margin-top:24px}
+.said{margin-top:64px}
+.pair{display:grid;gap:32px;max-width:900px}
+@media(min-width:700px){.pair{grid-template-columns:1fr 1fr}}
+.pair img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:16px}
 </style>
 <script>document.documentElement.className='js'</script>
 <script type="application/ld+json">
@@ -313,13 +317,13 @@ footer p{margin-bottom:8px}
       <li><a href="valentines-getaway-newport.html">Valentine's Weekend</a></li>
       <li><a href="st-patricks-day-newport.html">St. Patrick's Day Weekend</a></li>
       <li><a href="newport-midweek-getaways.html">Midweek Getaways</a></li>
-      <li><a href="#packages">Packages</a></li>
+      <li><a href="offers-new.html#packages">Packages</a></li>
       <li><a href="newport-winter-festival.html">Newport Winter Festival</a></li>
       <li><a href="spring-getaways-newport.html">Spring Getaways</a></li>
       <li><a target="_blank" rel="noopener" href="https://www.discovernewport.org/events/annual-events/">Newport Events Calendar</a></li>
       <li><a target="_blank" rel="noopener" href="https://secure.webrez.com/hotel/2029/giftcertificate">Gift Certificates</a></li>
     </ul></details></li>
-    <li><a href="#specialevents">Special Events</a></li>
+    <li><a href="offers-new.html#specialevents">Special Events</a></li>
     <li><a href="gallery.html">Gallery</a></li>
     <li><a href="innpolicies.html">Inn Policies</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -349,18 +353,6 @@ footer p{margin-bottom:8px}
   </div>
 </div>
 
-<section id="number-one" class="tint center">
-<div class="wrap">
-  <h2>Newport's #1 Inn on Tripadvisor, Five Years Running</h2>
-  <p class="lead">Five years in a row, guests have ranked the Almondy Inn the number one inn in Newport on Tripadvisor. Guests rate us 9.8 out of 10, "Exceptional," on Expedia and Hotels.com, and on Booking.com our location earns a perfect 10. We were also named a Tripadvisor Travelers&rsquo; Choice Best of the Best in 2023 and 2024.</p>
-  <ul class="scores">
-    <li><strong>#1</strong>Inn in Newport on Tripadvisor, 5 years running</li>
-    <li><strong>9.8</strong>Exceptional on Expedia and Hotels.com</li>
-    <li><strong>10</strong>Location score on Booking.com</li>
-  </ul>
-</div>
-</section>
-
 <section id="welcome">
 <div class="wrap">
   <div class="split">
@@ -371,7 +363,6 @@ footer p{margin-bottom:8px}
     </div>
     <div><img src="img/new/parlor-600.webp" srcset="img/new/parlor-400.webp 400w, img/new/parlor-600.webp 600w" sizes="(min-width: 800px) 50vw, 100vw" width="600" height="400" alt="Striped settee in the bay window of the inn parlor" class="" loading="lazy" decoding="async"></div>
   </div>
-  <div class="video"><button type="button" data-yt="KA67oaVg_ck" aria-label="Play the video tour of the inn"><img src="https://i.ytimg.com/vi/KA67oaVg_ck/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" onerror="this.onerror=null;this.src=this.src.replace('maxres','hq')"><span aria-hidden="true">&#9654;</span></button></div>
 </div>
 </section>
 
@@ -386,8 +377,27 @@ footer p{margin-bottom:8px}
 </div>
 </section>
 
-<section id="reviews">
+<section id="more">
+<div class="wrap pair">
+<div><a href="offers-new.html#packages" tabindex="-1" aria-hidden="true"><img src="img/new/events-480.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></a>
+<h3>Packages &amp; Special Events</h3><p>Romantic packages, birthdays, elopements, meetings and whole inn buy-outs.</p><a class="more" href="offers-new.html#packages">View packages and events</a></div>
+<div><a href="offers-new.html#seasons" tabindex="-1" aria-hidden="true"><img src="img/new/harbor-480.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></a>
+<h3>Explore Newport</h3><p>Mansions, island beaches, antique shops and restaurants, plus this year's events.</p><a class="more" href="offers-new.html#seasons">See what's on</a></div>
+</div>
+</section>
+
+<section id="reviews" class="tint">
 <div class="wrap">
+<div class="center">
+  <h2>Newport's #1 Inn on Tripadvisor, Five Years Running</h2>
+  <p class="lead">Five years in a row, guests have ranked the Almondy Inn the number one inn in Newport on Tripadvisor. Guests rate us 9.8 out of 10, "Exceptional," on Expedia and Hotels.com, and on Booking.com our location earns a perfect 10. We were also named a Tripadvisor Travelers&rsquo; Choice Best of the Best in 2023 and 2024.</p>
+  <ul class="scores">
+    <li><strong>#1</strong>Inn in Newport on Tripadvisor, 5 years running</li>
+    <li><strong>9.8</strong>Exceptional on Expedia and Hotels.com</li>
+    <li><strong>10</strong>Location score on Booking.com</li>
+  </ul>
+</div>
+<div class="said">
   <blockquote>"We loved our stay! The house was crisp and clean. The breakfast was really gourmet and fantastic, both days."<cite>Diane J</cite></blockquote>
   <div class="three quotes">
     <p>"Location was amazing! Could walk everywhere, parked car and never used it until we checked out!"<cite>Lorraine M</cite></p>
@@ -396,51 +406,7 @@ footer p{margin-bottom:8px}
   </div>
   <p class="center"><a target="_blank" rel="noopener" class="more" href="https://www.tripadvisor.com/Hotel_Review-g60978-d552585-Reviews-Almondy_Inn-Newport_Rhode_Island.html">Read more reviews on Tripadvisor</a></p>
 </div>
-</section>
-
-<section class="center" id="awards">
-<div class="wrap">
-  <h2>Guest awards, year after year</h2>
-  <ul class="badges"><li><img src="https://static.tacdn.com/img2/travelers_choice/widgets/tchotel_2026_L.png" alt="Tripadvisor Travelers Choice 2026" width="96" height="96" loading="lazy"></li><li><img src="https://static.tacdn.com/img2/travelers_choice/widgets/tchotel_2025_L.png" alt="Tripadvisor Travelers Choice 2025" width="96" height="96" loading="lazy"></li><li><img src="img/new/tc2024-200.webp" srcset="img/new/tc2024-200.webp 200w" sizes="96px" width="200" height="220" alt="Tripadvisor Best of the Best 2024" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2023-200.webp" srcset="img/new/tc2023-200.webp 200w" sizes="96px" width="200" height="188" alt="Tripadvisor Travelers Choice Best of the Best 2023" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2022b-200.webp" srcset="img/new/tc2022b-200.webp 200w" sizes="96px" width="200" height="137" alt="Tripadvisor Travelers Choice 2022" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2021-149.webp" srcset="img/new/tc2021-149.webp 149w" sizes="96px" width="149" height="100" alt="Tripadvisor Travelers Choice 2021" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2020b-147.webp" srcset="img/new/tc2020b-147.webp 147w" sizes="96px" width="147" height="104" alt="Tripadvisor Travelers Choice 2020" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2019b-154.webp" srcset="img/new/tc2019b-154.webp 154w" sizes="96px" width="154" height="118" alt="Tripadvisor Certificate of Excellence 2019" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2017b-153.webp" srcset="img/new/tc2017b-153.webp 153w" sizes="96px" width="153" height="120" alt="Tripadvisor Certificate of Excellence 2017" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2016b-155.webp" srcset="img/new/tc2016b-155.webp 155w" sizes="96px" width="155" height="119" alt="Tripadvisor Certificate of Excellence 2016" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2015b-153.webp" srcset="img/new/tc2015b-153.webp 153w" sizes="96px" width="153" height="119" alt="Tripadvisor Certificate of Excellence 2015" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2014b-152.webp" srcset="img/new/tc2014b-152.webp 152w" sizes="96px" width="152" height="119" alt="Tripadvisor Certificate of Excellence 2014" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2013b-154.webp" srcset="img/new/tc2013b-154.webp 154w" sizes="96px" width="154" height="121" alt="Tripadvisor Certificate of Excellence 2013" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2012b-153.webp" srcset="img/new/tc2012b-153.webp 153w" sizes="96px" width="153" height="119" alt="Tripadvisor Certificate of Excellence 2012" class="" loading="lazy" decoding="async"></li></ul>
-</div>
-</section>
-
-<section class="tint" id="seasons">
-<div class="wrap columns">
-  <div>
-    <h2>Newport in every season</h2>
-    <ul class="list seasons"><li><a href="valentines-getaway-newport.html"><img src="img/new/s-val-320.webp" srcset="img/new/s-val-160.webp 160w, img/new/s-val-320.webp 320w" sizes="96px" width="320" height="213" alt="" class="" loading="lazy" decoding="async">
-<span><strong>Valentine's Weekend</strong>Feb 12 to 15</span></a></li><li><a href="newport-winter-festival.html"><img src="img/new/s-winter-320.webp" srcset="img/new/s-winter-160.webp 160w, img/new/s-winter-320.webp 320w" sizes="96px" width="320" height="213" alt="" class="" loading="lazy" decoding="async">
-<span><strong>Newport Winter Festival</strong>Feb 12 to 21</span></a></li><li><a href="st-patricks-day-newport.html"><img src="img/new/s-pat-320.webp" srcset="img/new/s-pat-160.webp 160w, img/new/s-pat-320.webp 320w" sizes="96px" width="320" height="320" alt="" class="" loading="lazy" decoding="async">
-<span><strong>St. Patrick's Day Weekend</strong>Mar 12 to 14</span></a></li><li><a href="spring-getaways-newport.html"><img src="img/new/s-spring-320.webp" srcset="img/new/s-spring-160.webp 160w, img/new/s-spring-320.webp 320w" sizes="96px" width="320" height="320" alt="" class="" loading="lazy" decoding="async">
-<span><strong>Spring Getaways</strong>April and May</span></a></li><li><a href="newport-midweek-getaways.html"><img src="img/new/s-mid-320.webp" srcset="img/new/s-mid-160.webp 160w, img/new/s-mid-320.webp 320w" sizes="96px" width="320" height="320" alt="" class="" loading="lazy" decoding="async">
-<span><strong>Midweek Getaways</strong>Sunday to Thursday</span></a></li></ul>
-  </div>
-  <div>
-    <h2>2027 Newport Events</h2>
-    <ul class="list events"><li><strong>Newport Burger Bender</strong><span>Feb 12 - 21, 2027, Participating Restaurants</span></li><li><strong>Newport Winter Festival</strong><span>Feb 12 - 21, 2027, Across Newport, Ri</span></li><li><strong>St. Patrick's Day Parade</strong><span>March 13, 2027, Thames Street</span></li><li><strong>Newport Daffodil Days</strong><span>April 1 - 30, 2027, Across Newport, Ri</span></li></ul>
-    <details class="all"><summary>Show all 18 events</summary><ul class="list events"><li><strong>Daffodil Days at Blithewold</strong><span>Late March - Early May, 2027 (Dates TBA), Blithewold Mansion</span></li><li><strong>Newport Oyster &Amp; Chowder Festival</strong><span>May 22 - 23, 2027, Bowens Wharf</span></li><li><strong>Rogue Island Comedy Festival (Spring)</strong><span>May 27 - 31, 2027, Multiple Locations</span></li><li><strong>Newport International Polo Series</strong><span>June 5 - Sept 25, 2027, Newport Polo Grounds</span></li><li><strong>Newport Flower Show</strong><span>June 18 - 20, 2027, Rosecliff</span></li><li><strong>Newport Pride</strong><span>June 26, 2027, Around Newport</span></li><li><strong>Newport Classical Music Festival</strong><span>July 1, 2027 - July 18, 2027, In &Amp; Around Newport</span></li><li><strong>Hall Of Fame Open</strong><span>July 4, 2027 - July 11, 2027, Int'l Tennis Hall Of Fame</span></li><li><strong>Newport Folk Festival</strong><span>July 23, 2027 - July 25, 2027, Fort Adams</span></li><li><strong>Newport Jazz Festival</strong><span>July 30, 2027 - Aug 1, 2027, Fort Adams</span></li><li><strong>International Boat Show</strong><span>Sept 16, 2027 - Sept 19, 2027, Newport Yachting Center</span></li><li><strong>Wine &Amp; Food Festival</strong><span>Sept 17, 2027 - Sept 19, 2027, Rosecliff</span></li><li><strong>Audrain’s Motor Week</strong><span>Sept 30, 2027 - Oct 4, 2027, Around Newport</span></li><li><strong>Rogue Island Comedy Festival (Fall)</strong><span>Oct 7 - 11, 2027, Multiple Locations</span></li></ul></details>
-  </div>
-</div>
-</section>
-
-<section id="packages">
-<div class="wrap columns">
-  <div>
-    <h2>Packages</h2>
-    <p>Add some spice to your stay. Package prices are added to your room rate, plus tax. Call us at <a href="tel:+14018487202">(401) 848-7202</a>.</p>
-    <ul class="list packs"><li><div><strong>Just Because Package I</strong><p>French champagne, a dozen roses, chocolates and 2 cupcakes.</p></div><span>$175</span></li><li><div><strong>Just Because Package II</strong><p>Sparkling wine, a dozen roses, chocolates and 2 cupcakes.</p></div><span>$125</span></li><li><div><strong>Just Because Package III</strong><p>Sparkling wine and a dozen roses.</p></div><span>$75</span></li><li><div><strong>Happy Birthday Package</strong><p>French champagne, roses, chocolate and 2 cupcakes, or customize your options.</p></div><span>Call us</span></li><li><div><strong>Elopement Package</strong><p>Elegant bed and breakfast, stunning architecture and a romantic history make Newport the place to say "I do."</p></div><span>Call us</span></li><li><div><strong>Family &amp; Friends Private Retreat</strong><p>All 6 rooms, up to 16 guests, your own event planner, your own menu and entertainment, personalized happy hour.</p></div><span>Subject to availability</span></li></ul>
-  </div>
-  <div id="specialevents">
-    <h2>Special Events</h2>
-    <img src="img/new/events-480.webp" srcset="img/new/events-360.webp 360w, img/new/events-480.webp 480w" sizes="(min-width: 800px) 45vw, 100vw" width="480" height="320" alt="Champagne flutes with raspberries and rosemary" class="" loading="lazy" decoding="async">
-    <ul class="list">
-      <li>C-suite meetings and incentive programs</li>
-      <li>Buy-outs for weddings and special holidays, sleeping up to 16</li>
-      <li>Catering and meeting space</li>
-    </ul>
-    <p style="margin-top:20px"><a class="btn" href="mailto:innkeepers@almondyinn.com?subject=Event%20at%20the%20Almondy%20Inn">Plan your event</a></p>
-  </div>
+<div class="center said"><ul class="badges"><li><img src="https://static.tacdn.com/img2/travelers_choice/widgets/tchotel_2026_L.png" alt="Tripadvisor Travelers Choice 2026" width="96" height="96" loading="lazy"></li><li><img src="https://static.tacdn.com/img2/travelers_choice/widgets/tchotel_2025_L.png" alt="Tripadvisor Travelers Choice 2025" width="96" height="96" loading="lazy"></li><li><img src="img/new/tc2024-200.webp" srcset="img/new/tc2024-200.webp 200w" sizes="96px" width="200" height="220" alt="Tripadvisor Best of the Best 2024" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2023-200.webp" srcset="img/new/tc2023-200.webp 200w" sizes="96px" width="200" height="188" alt="Tripadvisor Travelers Choice Best of the Best 2023" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2022b-200.webp" srcset="img/new/tc2022b-200.webp 200w" sizes="96px" width="200" height="137" alt="Tripadvisor Travelers Choice 2022" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2021-149.webp" srcset="img/new/tc2021-149.webp 149w" sizes="96px" width="149" height="100" alt="Tripadvisor Travelers Choice 2021" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2020b-147.webp" srcset="img/new/tc2020b-147.webp 147w" sizes="96px" width="147" height="104" alt="Tripadvisor Travelers Choice 2020" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2019b-154.webp" srcset="img/new/tc2019b-154.webp 154w" sizes="96px" width="154" height="118" alt="Tripadvisor Certificate of Excellence 2019" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2017b-153.webp" srcset="img/new/tc2017b-153.webp 153w" sizes="96px" width="153" height="120" alt="Tripadvisor Certificate of Excellence 2017" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2016b-155.webp" srcset="img/new/tc2016b-155.webp 155w" sizes="96px" width="155" height="119" alt="Tripadvisor Certificate of Excellence 2016" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2015b-153.webp" srcset="img/new/tc2015b-153.webp 153w" sizes="96px" width="153" height="119" alt="Tripadvisor Certificate of Excellence 2015" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2014b-152.webp" srcset="img/new/tc2014b-152.webp 152w" sizes="96px" width="152" height="119" alt="Tripadvisor Certificate of Excellence 2014" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2013b-154.webp" srcset="img/new/tc2013b-154.webp 154w" sizes="96px" width="154" height="121" alt="Tripadvisor Certificate of Excellence 2013" class="" loading="lazy" decoding="async"></li><li><img src="img/new/tc2012b-153.webp" srcset="img/new/tc2012b-153.webp 153w" sizes="96px" width="153" height="119" alt="Tripadvisor Certificate of Excellence 2012" class="" loading="lazy" decoding="async"></li></ul></div>
 </div>
 </section>
 
@@ -531,12 +497,6 @@ footer p{margin-bottom:8px}
     play.onclick=function(){paused=!paused;schedule()};
     dots[0].setAttribute('aria-current',true);schedule();
   })();
-  document.querySelector('[data-yt]').onclick=function(){
-    var f=document.createElement('iframe');
-    f.src='https://www.youtube-nocookie.com/embed/'+this.dataset.yt+'?autoplay=1';
-    f.title='Video tour of the Almondy Inn';f.allow='autoplay; fullscreen';f.allowFullscreen=true;
-    this.replaceWith(f);
-  };
   // Facebook is heavy, so it only loads when a visitor gets close to it.
   function loadFb(){
     var s=document.createElement('script');s.src='https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0';

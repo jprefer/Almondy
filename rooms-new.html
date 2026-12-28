@@ -159,6 +159,8 @@ footer p{margin-bottom:8px}
 .tags li:not(:last-child)::after{content:"|";margin:0 10px;font-weight:400;color:#bbb}
 .links{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:auto;padding-top:16px}
 .links .btn{padding:9px 24px}
+.tour{text-align:center;margin-top:88px}
+.tour+.video{margin-top:0}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
@@ -176,13 +178,13 @@ footer p{margin-bottom:8px}
       <li><a href="valentines-getaway-newport.html">Valentine's Weekend</a></li>
       <li><a href="st-patricks-day-newport.html">St. Patrick's Day Weekend</a></li>
       <li><a href="newport-midweek-getaways.html">Midweek Getaways</a></li>
-      <li><a href="indexnew.html#packages">Packages</a></li>
+      <li><a href="offers-new.html#packages">Packages</a></li>
       <li><a href="newport-winter-festival.html">Newport Winter Festival</a></li>
       <li><a href="spring-getaways-newport.html">Spring Getaways</a></li>
       <li><a target="_blank" rel="noopener" href="https://www.discovernewport.org/events/annual-events/">Newport Events Calendar</a></li>
       <li><a target="_blank" rel="noopener" href="https://secure.webrez.com/hotel/2029/giftcertificate">Gift Certificates</a></li>
     </ul></details></li>
-    <li><a href="indexnew.html#specialevents">Special Events</a></li>
+    <li><a href="offers-new.html#specialevents">Special Events</a></li>
     <li><a href="gallery.html">Gallery</a></li>
     <li><a href="innpolicies.html">Inn Policies</a></li>
     <li><a href="indexnew.html#contact">Contact</a></li>
@@ -243,6 +245,8 @@ footer p{margin-bottom:8px}
 <p class="links"><a class="more" href="rooms-captain.html">See the Captain's Quarters</a><a class="btn" target="_blank" rel="noopener" href="https://secure.webrez.com/hotel/2029?rc_id=14909">Book</a></p>
 </article>
 </div>
+<h2 class="tour">Take the video tour</h2>
+  <div class="video"><button type="button" data-yt="KA67oaVg_ck" aria-label="Play the video tour of the inn"><img src="https://i.ytimg.com/vi/KA67oaVg_ck/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" onerror="this.onerror=null;this.src=this.src.replace('maxres','hq')"><span aria-hidden="true">&#9654;</span></button></div>
 </div>
 </section>
 </main>
@@ -295,6 +299,12 @@ footer p{margin-bottom:8px}
     play.onclick=function(){paused=!paused;schedule()};
     dots[0].setAttribute('aria-current',true);schedule();
   })();
+  document.querySelector('[data-yt]').onclick=function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+this.dataset.yt+'?autoplay=1';
+    f.title='Video tour of the Almondy Inn';f.allow='autoplay; fullscreen';f.allowFullscreen=true;
+    this.replaceWith(f);
+  };
 })();
 </script>
 </body>
