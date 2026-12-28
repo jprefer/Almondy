@@ -183,6 +183,11 @@ h1,h2,h3,blockquote{font-weight:400;font-synthesis:none}
 h2{font-size:clamp(1.85rem,2.9vw,2.35rem)}
 h3{font-size:1.45rem}
 .intro h1{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:6px}
+/* Photos open up as you scroll to them */
+@media (prefers-reduced-motion:no-preference){
+.reveal{clip-path:inset(18% 8% 18% 8%);opacity:0;transform:translateY(36px);transition:clip-path 1.2s cubic-bezier(.2,.7,.2,1),opacity .9s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{clip-path:inset(0 0 0 0);opacity:1;transform:none}
+}
 </style>
 <script>document.documentElement.className='js'</script>
 <script type="application/ld+json">
@@ -499,6 +504,21 @@ h3{font-size:1.45rem}
   document.addEventListener('click',function(e){if(!f.contains(e.target))show(false)});
   f.addEventListener('keydown',function(e){if(e.key==='Escape'){show(false);open.focus()}});
   f.addEventListener('submit',function(e){if(!a||!b){e.preventDefault();show(true)}});
+})();
+</script>
+<script>
+(function(){
+  if(!('IntersectionObserver' in window))return;
+  var pics=[].filter.call(document.querySelectorAll('main section img'),function(i){return !i.closest('.badges')});
+  var io=new IntersectionObserver(function(list){list.forEach(function(e){
+    if(!e.isIntersecting)return;io.unobserve(e.target);
+    var i=e.target.querySelector('img.reveal');setTimeout(function(){i.classList.add('in')},+i.dataset.wait||0);
+  })},{rootMargin:'0px 0px -12% 0px'});
+  pics.forEach(function(i){
+    var box=i.parentNode,col=box.closest('.three>div,.pair>div');
+    if(col)i.dataset.wait=[].indexOf.call(col.parentNode.children,col)*180;
+    i.classList.add('reveal');if(box.tagName==='A')box.style.display='block';io.observe(box);
+  });
 })();
 </script>
 </body>
