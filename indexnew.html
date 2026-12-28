@@ -151,6 +151,31 @@ footer p{margin-bottom:8px}
 .pair{display:grid;gap:32px;max-width:900px}
 @media(min-width:700px){.pair{grid-template-columns:1fr 1fr}}
 .pair img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:16px}
+.hero{position:relative}
+.finder{position:absolute;z-index:10;top:20px;left:50%;transform:translateX(-50%);width:min(760px,calc(100% - 32px));display:grid;grid-template-columns:1.3fr .9fr 1.1fr auto;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);line-height:1.35}
+.finder .f{display:block;padding:2px 14px;border-right:1px solid #ddd;text-align:left;min-width:0}
+.finder .f b{display:block;font-size:13px}
+.finder button.f{background:none;border-width:0 1px 0 0;font:inherit;color:inherit;cursor:pointer}
+.finder select,.finder input{display:block;width:100%;border:0;background:transparent;font:inherit;font-size:16px;color:var(--ink);padding:0}
+.finder .go{border:0;cursor:pointer;font:inherit;font-weight:700;margin-left:12px;border-radius:4px;padding:11px 22px;display:flex;gap:8px;align-items:center}
+.cal{position:absolute;top:calc(100% + 8px);left:0;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:16px;display:flex;flex-wrap:wrap;gap:8px 28px;width:max-content;max-width:100%}
+.cal[hidden]{display:none}
+.cal .hint{width:100%;margin:0;display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:700}
+.cal .nav button{background:none;border:1px solid #ddd;border-radius:4px;width:36px;height:36px;cursor:pointer;font:inherit;margin-left:6px}
+.cal table{border-collapse:collapse;text-align:center;font-size:14px}
+.cal caption{font-weight:700;padding-bottom:6px}
+.cal th{font-weight:400;color:var(--grey);font-size:12px}
+.cal td button{width:38px;height:36px;border:0;background:none;font:inherit;cursor:pointer}
+.cal td button:disabled{color:#bbb;cursor:default}
+.cal td button.mid{background:#f4e8ea}
+.cal td button.end{background:var(--wine);color:#fff}
+@media(max-width:700px){
+.finder{position:relative;top:0;left:0;transform:none;width:100%;border-radius:0;box-shadow:none;border-width:0 0 1px;grid-template-columns:1fr 1fr;gap:10px 0;padding:14px 8px}
+.finder .f:nth-of-type(2){border-right:0}
+.finder .code{border-right:0}
+.finder .go{margin:0 8px;justify-content:center}
+.cal{left:8px;right:8px;width:auto;max-width:none;justify-content:center}
+}
 </style>
 <script>document.documentElement.className='js'</script>
 <script type="application/ld+json">
@@ -248,6 +273,7 @@ footer p{margin-bottom:8px}
 </header>
 
 <main id="main">
+<div class="hero">
 <div class="slides" role="region" aria-roledescription="carousel" aria-label="Photos of the inn">
   <img class="on" src="img/new/front-1920.webp" srcset="img/new/front-640.webp 640w, img/new/front-1024.webp 1024w, img/new/front-1600.webp 1600w, img/new/front-1920.webp 1920w" sizes="100vw" width="1920" height="1081" alt="Front porch and sign of the Almondy Inn at 25 Pelham Street" style="object-position:85% 40%" fetchpriority="high">
   <img data-src="img/new/bedroom-1920.webp" data-srcset="img/new/bedroom-640.webp 640w, img/new/bedroom-1024.webp 1024w, img/new/bedroom-1600.webp 1600w, img/new/bedroom-1920.webp 1920w" sizes="100vw" alt="Guestroom with a four-poster bed, fireplace and blue settee in a bay window" style="object-position:50% 55%">
@@ -256,6 +282,18 @@ footer p{margin-bottom:8px}
   <img data-src="img/new/burgundy-wide-1920.webp" data-srcset="img/new/burgundy-wide-640.webp 640w, img/new/burgundy-wide-1024.webp 1024w, img/new/burgundy-wide-1600.webp 1600w, img/new/burgundy-wide-1920.webp 1920w" sizes="100vw" alt="Burgundy Room with a carved four-poster bed, bay window and fireplace" style="object-position:35% 55%">
   <img data-src="img/new/sunset-fireplace-1920.webp" data-srcset="img/new/sunset-fireplace-640.webp 640w, img/new/sunset-fireplace-1024.webp 1024w, img/new/sunset-fireplace-1600.webp 1600w, img/new/sunset-fireplace-1920.webp 1920w" sizes="100vw" alt="Sunset Room corner fireplace between two windows, seen past the carved four-poster bed" style="object-position:55% 68%">
   <div class="slide-controls"><button type="button" class="play">Pause</button></div>
+</div>
+<form class="finder" action="https://secure.webrez.com/hotel/2029/" method="get" target="_blank" aria-label="Check availability">
+  <input type="hidden" name="table" value="hotels"><input type="hidden" name="hotel_id" value="2029"><input type="hidden" name="listing_id" value="2029">
+  <input type="hidden" name="mode" value="command"><input type="hidden" name="command" value="pleasewait"><input type="hidden" name="nextcommand" value="roomsearch">
+  <input type="hidden" name="rc_id" value="14909"><input type="hidden" name="date_from"><input type="hidden" name="date_to">
+  <input type="hidden" name="num_children" value="0"><input type="hidden" name="num_babies" value="0">
+  <button class="f dates" type="button" aria-expanded="false" aria-controls="cal"><b>Dates</b><span>Add dates</span></button>
+  <label class="f"><b>Guests</b><select name="num_adults"><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option></select></label>
+  <label class="f code"><b>Special Rates &amp; Codes</b><input name="access_code" placeholder="Add rate or code" autocomplete="off"></label>
+  <button class="btn go" type="submit"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg>Search</button>
+  <div class="cal" id="cal" hidden></div>
+</form>
 </div>
 
 <div class="intro">
@@ -411,6 +449,53 @@ footer p{margin-bottom:8px}
     var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();loadFb()}},{rootMargin:'300px'});
     io.observe(document.getElementById('fb'));
   }else{loadFb();loadWeather()}
+})();
+</script>
+<script>
+(function(){
+  var f=document.querySelector('.finder');if(!f)return;
+  var open=f.querySelector('.dates'),cal=document.getElementById('cal'),label=open.querySelector('span');
+  var today=new Date();today.setHours(0,0,0,0);
+  var view=new Date(today.getFullYear(),today.getMonth(),1),a=null,b=null;
+  var M='January February March April May June July August September October November December'.split(' ');
+  function key(d){return ''+d.getFullYear()+('0'+(d.getMonth()+1)).slice(-2)+('0'+d.getDate()).slice(-2)}
+  function short(d){return M[d.getMonth()].slice(0,3)+' '+d.getDate()}
+  function month(start){
+    var y=start.getFullYear(),m=start.getMonth(),h='<table><caption>'+M[m]+' '+y+'</caption><tr>';
+    'Su Mo Tu We Th Fr Sa'.split(' ').forEach(function(d){h+='<th scope="col">'+d+'</th>'});
+    h+='</tr><tr>';
+    var lead=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate(),i;
+    for(i=0;i<lead;i++)h+='<td></td>';
+    for(i=1;i<=days;i++){
+      var d=new Date(y,m,i),c='';
+      if((a&&+d===+a)||(b&&+d===+b))c='end';else if(a&&b&&d>a&&d<b)c='mid';
+      h+='<td><button type="button" data-day="'+i+'" data-m="'+m+'" data-y="'+y+'" class="'+c+'"'+(d<today?' disabled':'')+(c==='end'?' aria-pressed="true"':'')+' aria-label="'+M[m]+' '+i+' '+y+'">'+i+'</button></td>';
+      if((lead+i)%7===0)h+='</tr><tr>';
+    }
+    return h+'</tr></table>';
+  }
+  function draw(){
+    var two=window.matchMedia('(min-width:701px)').matches;
+    cal.innerHTML='<p class="hint"><span role="status">'+(a&&!b?'Now pick your departure date':'Pick your arrival date')+'</span><span class="nav"><button type="button" data-go="-1" aria-label="Previous month">&lsaquo;</button><button type="button" data-go="1" aria-label="Next month">&rsaquo;</button></span></p>'+month(view)+(two?month(new Date(view.getFullYear(),view.getMonth()+1,1)):'');
+  }
+  function show(on){cal.hidden=!on;open.setAttribute('aria-expanded',on);if(on)draw()}
+  open.addEventListener('click',function(){show(cal.hidden)});
+  cal.addEventListener('click',function(e){
+    e.stopPropagation();
+    var t=e.target.closest('button');if(!t||t.disabled)return;
+    if(t.dataset.go){
+      var n=new Date(view.getFullYear(),view.getMonth()+ +t.dataset.go,1);
+      if(n>=new Date(today.getFullYear(),today.getMonth(),1)){view=n;draw()}
+      return;
+    }
+    var d=new Date(+t.dataset.y,+t.dataset.m,+t.dataset.day);
+    if(!a||b||d<=a){a=d;b=null;label.textContent=short(a)+' to ...';draw()}
+    else{b=d;label.textContent=short(a)+' to '+short(b);show(false);open.focus()}
+    f.date_from.value=a?key(a):'';f.date_to.value=b?key(b):'';
+  });
+  document.addEventListener('click',function(e){if(!f.contains(e.target))show(false)});
+  f.addEventListener('keydown',function(e){if(e.key==='Escape'){show(false);open.focus()}});
+  f.addEventListener('submit',function(e){if(!a||!b){e.preventDefault();show(true)}});
 })();
 </script>
 </body>
