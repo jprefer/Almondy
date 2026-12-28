@@ -126,7 +126,6 @@ ul.list{list-style:none}
 details.all summary{cursor:pointer;font-weight:700;color:var(--wine);padding:16px 0}
 .columns{display:grid;gap:56px}
 @media(min-width:800px){.columns{grid-template-columns:1fr 1fr}}
-#fb{display:flex;justify-content:center;min-height:120px;margin-top:20px}
 
 footer{background:#333;color:#fff;padding:48px 0 110px}
 footer a{color:#fff}
@@ -380,14 +379,6 @@ h3{font-size:1.45rem}
 </div>
 </section>
 
-<section class="tint center" id="latest">
-<div class="wrap">
-  <h2>Latest from the Inn</h2>
-  <p><a target="_blank" rel="noopener" href="https://www.facebook.com/almondyinn">Facebook</a> &nbsp; <a target="_blank" rel="noopener" href="https://www.instagram.com/almondyinn/">Instagram</a></p>
-  <div id="fb"><div class="fb-page" data-href="https://www.facebook.com/almondyinn" data-tabs="timeline" data-width="500" data-height="1100" data-small-header="true" data-adapt-container-width="true" data-show-facepile="false"></div></div>
-</div>
-</section>
-
 <section id="contact" class="center">
 <div class="wrap">
   <h2>Contact Us</h2>
@@ -407,6 +398,7 @@ h3{font-size:1.45rem}
 <footer>
 <div class="wrap center">
   <p><a href="rooms-new.html">Rooms &amp; Suites</a> &nbsp; <a href="gallery-new.html">Gallery</a> &nbsp; <a href="policies-new.html">Inn Policies</a> &nbsp; <a target="_blank" rel="noopener" href="https://secure.webrez.com/hotel/2029/giftcertificate">Gift Certificates</a></p>
+  <p><a target="_blank" rel="noopener" href="https://www.facebook.com/almondyinn">Facebook</a> &nbsp; <a target="_blank" rel="noopener" href="https://www.instagram.com/almondyinn/">Instagram</a></p>
   <p>&copy; 2027 Almondy Inn. All Rights Reserved.</p>
 </div>
 </footer>
@@ -453,20 +445,13 @@ h3{font-size:1.45rem}
     play.onclick=function(){paused=!paused;schedule()};
     dots[0].setAttribute('aria-current',true);schedule();
   })();
-  // Facebook is heavy, so it only loads when a visitor gets close to it.
-  function loadFb(){
-    var s=document.createElement('script');s.src='https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0';
-    s.async=true;s.crossOrigin='anonymous';document.body.appendChild(s);
-  }
   function loadWeather(){
     var s=document.createElement('script');s.id='weatherwidget-io-js';s.src='https://weatherwidget.io/js/widget.min.js';document.body.appendChild(s);
   }
   if('IntersectionObserver' in window){
     var wo=new IntersectionObserver(function(en){if(en[0].isIntersecting){wo.disconnect();loadWeather()}},{rootMargin:'300px'});
     wo.observe(document.getElementById('weather'));
-    var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();loadFb()}},{rootMargin:'300px'});
-    io.observe(document.getElementById('fb'));
-  }else{loadFb();loadWeather()}
+  }else{loadWeather()}
 })();
 </script>
 <script>
