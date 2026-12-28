@@ -7,18 +7,22 @@
 <meta name="description" content="Packages, special events and things to do in Newport from the Almondy Inn.">
 <title>Packages &amp; Special Events | Almondy Inn (preview)</title>
 <link rel="shortcut icon" href="img/favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&family=Mulish:wght@400;700&display=swap">
+<link rel="preload" href="fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:'Marcellus';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/marcellus-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/source-sans-3-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-italic.woff2) format('woff2')}
+
 :root{--wine:#6E0A1E;--gold:#FFC12B;--ink:#333;--grey:#5A5959;--line:#ECECEC;--paper:#FBFBFB}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font:400 16px/1.75 Mulish,system-ui,sans-serif;color:var(--ink);background:#fff}
+body{font:400 17.5px/1.7 'Source Sans 3',system-ui,sans-serif;color:var(--ink);background:#fff}
 img{display:block;max-width:100%;height:auto}
 a{color:var(--wine)}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:500;line-height:1.2}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.2}
 h2{font-size:clamp(1.7rem,2.6vw,2.2rem);margin-bottom:20px}
 h3{font-size:1.5rem;margin-bottom:8px}
 .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
@@ -99,8 +103,8 @@ nav details ul a{padding:9px 16px}
 .when{color:var(--gold);font-weight:700}
 .amen{margin-top:48px;padding-top:28px;border-top:1px solid rgba(255,255,255,.3);max-width:60em}
 
-blockquote{max-width:24em;margin:0 auto;text-align:center;font:600 clamp(1.7rem,3.4vw,2.5rem)/1.3 Cormorant,Georgia,serif}
-cite{display:block;font:400 16px Mulish,sans-serif;color:var(--grey);margin-top:14px}
+blockquote{max-width:24em;margin:0 auto;text-align:center;font:400 clamp(1.6rem,3.2vw,2.3rem)/1.35 Marcellus,Georgia,serif}
+cite{display:block;font:400 16px 'Source Sans 3',sans-serif;color:var(--grey);margin-top:14px}
 .quotes{margin-top:56px;color:var(--grey)}
 .center{text-align:center}
 #awards{padding-top:0}
@@ -151,6 +155,10 @@ footer p{margin-bottom:8px}
 .pair{display:grid;gap:32px;max-width:900px}
 @media(min-width:700px){.pair{grid-template-columns:1fr 1fr}}
 .pair img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:16px}
+h1,h2,h3,blockquote{font-weight:400;font-synthesis:none}
+h2{font-size:clamp(1.85rem,2.9vw,2.35rem)}
+h3{font-size:1.45rem}
+.intro h1{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:6px}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
