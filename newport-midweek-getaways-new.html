@@ -369,5 +369,11 @@ src="https://www.facebook.com/tr?id=259482429451861&ev=PageView&noscript=1"
   document.addEventListener('keydown',function(e){if(e.key==='Escape'){setMenu(false);shut()}});
 })();
 </script>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href^="tel:"]');
+  if(a&&typeof gtag==='function')gtag('event','phone_click',{phone_number:a.getAttribute('href').slice(4),page_path:location.pathname});
+});
+</script>
 </body>
 </html>
