@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Accessibility at the Almondy Inn and on our website.">
+<title>Accessibility | Almondy Inn (preview)</title>
+<link rel="shortcut icon" href="img/favicon.ico">
+<link rel="preload" href="fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Marcellus';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/marcellus-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/source-sans-3-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-italic.woff2) format('woff2')}
+
+:root{--wine:#6E0A1E;--gold:#FFC12B;--ink:#333;--grey:#5A5959;--line:#ECECEC;--paper:#FBFBFB}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 17.5px/1.7 'Source Sans 3',system-ui,sans-serif;color:var(--ink);background:#fff}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--wine)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.2}
+h2{font-size:clamp(1.7rem,2.6vw,2.2rem);margin-bottom:20px}
+h3{font-size:1.5rem;margin-bottom:8px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:clamp(64px,9vw,128px) 0}
+.tint{background:var(--paper);border-block:1px solid var(--line)}
+.btn{display:inline-block;background:var(--wine);color:#fff;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:2px}
+.btn:hover{background:#520716}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:30}
+
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.logo img{width:96px}
+nav ul{display:flex;list-style:none;align-items:center;gap:2px}
+nav a,nav summary{display:block;padding:10px 8px;color:var(--ink);text-decoration:none;font-size:17.5px;white-space:nowrap;cursor:pointer}
+nav a:hover,nav summary:hover{color:var(--wine)}
+nav details{position:relative}
+nav summary{list-style:none}nav summary::after{content:" \25BE"}
+nav summary::-webkit-details-marker{display:none}
+nav details ul{position:absolute;top:100%;left:0;display:block;background:#fff;border:1px solid var(--line);box-shadow:0 8px 20px rgba(0,0,0,.12);min-width:250px;padding:6px 0}
+nav details ul a{padding:9px 16px}
+.book-top{padding:10px 18px}
+.menu-btn{display:none;background:none;border:1px solid var(--line);font:inherit;padding:9px 14px;color:var(--ink)}
+@media(max-width:999px){
+ .menu-btn{display:block;margin-left:auto}
+ .js nav{display:none}
+ nav{order:5;width:100%}
+ .bar{flex-wrap:wrap}
+ nav.open{display:block;max-height:70vh;overflow:auto}
+ nav ul{display:block}
+ nav a,nav summary{font-size:18.5px;padding:11px 4px}
+ nav details ul{position:static;box-shadow:none;border:0;padding-left:14px}
+}
+
+.slides{position:relative;height:clamp(420px,calc(100vh - 300px),780px);background:#222;overflow:hidden}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease-in-out}
+.slides img.on{opacity:1}
+.slide-controls{position:absolute;right:12px;bottom:10px;display:none;align-items:center;background:rgba(0,0,0,.45);border-radius:2px}
+.js .slide-controls{display:flex}
+.slide-controls button{background:none;border:0;color:#fff;cursor:pointer;min-width:32px;height:36px;font:inherit;font-size:13px}
+.slide-controls .dot::before{content:"";display:block;width:8px;height:8px;margin:auto;border-radius:50%;border:1px solid #fff}
+.slide-controls .dot[aria-current=true]::before{background:#fff}
+.slide-controls .play{padding:0 10px;min-width:64px}
+.intro{text-align:center;padding:36px 0 40px;border-bottom:1px solid var(--line)}
+.intro h1{font-size:clamp(1.8rem,3vw,2.5rem);margin-bottom:8px}
+.intro p{color:var(--grey);max-width:36em;margin:0 auto 22px}
+.intro .aaa{color:var(--wine);font-weight:700;margin-bottom:4px}
+.intro .alt{margin-left:22px;font-weight:700;display:inline-block;padding:12px 0}
+
+.split{display:grid;gap:48px;align-items:center}
+@media(min-width:800px){.split{grid-template-columns:1fr 1fr}}
+.split p{margin-bottom:14px;max-width:34em}
+#number-one h2{max-width:18em;margin-inline:auto}
+.lead{max-width:40em;margin:0 auto;color:var(--grey)}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;list-style:none;max-width:640px;margin:32px auto 0}
+.scores li{border:1px solid var(--wine);border-radius:4px;padding:18px 8px;font-size:14px;line-height:1.4;background:#fff}
+.scores strong{display:block;font-weight:400;font-size:1.6rem;line-height:1.2;color:var(--wine);margin-bottom:6px}
+.video{position:relative;aspect-ratio:16/9;max-width:820px;margin:48px auto 0;background:#000}
+.video button,.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video button{background:#000;cursor:pointer;overflow:hidden}
+.video button img{width:100%;height:100%;object-fit:cover}
+.video button span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:54px;line-height:54px;border-radius:12px;background:var(--wine);color:#fff;font-size:24px}
+
+.room{display:grid;margin-top:48px}
+.room img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.room-text{padding:18px 0 0}
+.room-text p{color:var(--grey);margin-bottom:8px}
+.more{font-weight:700}
+@media(min-width:800px){
+ .room{grid-template-columns:7fr 5fr;gap:48px;align-items:center}
+ .room-text{padding:0}
+ .room:nth-of-type(even){grid-template-columns:5fr 7fr}
+ .room:nth-of-type(even) .room-photo{order:2}
+}
+
+.band{background:var(--wine);color:#fff}
+.three{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.three img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:16px}
+.when{color:var(--gold);font-weight:700}
+.amen{margin-top:48px;padding-top:28px;border-top:1px solid rgba(255,255,255,.3);max-width:60em}
+
+blockquote{max-width:24em;margin:0 auto;text-align:center;font:400 clamp(1.6rem,3.2vw,2.3rem)/1.35 Marcellus,Georgia,serif}
+cite{display:block;font:400 16px 'Source Sans 3',sans-serif;color:var(--grey);margin-top:14px}
+.quotes{margin-top:56px;color:var(--grey)}
+.center{text-align:center}
+#awards{padding-top:0}
+.badges{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:24px;list-style:none}.badges img{width:96px;height:auto}
+.visit{display:grid;gap:24px;margin-top:40px;text-align:left}
+@media(min-width:800px){.visit{grid-template-columns:3fr 2fr}}
+.visit iframe{width:100%;height:340px;border:1px solid var(--line)}
+#weather{min-height:200px}
+
+ul.list{list-style:none}
+.list li{border-bottom:1px solid var(--line);padding:14px 0}
+.seasons a{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--grey)}
+.seasons img{width:96px;height:72px;object-fit:cover;flex:none}
+.seasons strong,.events strong{display:block;color:var(--ink)}
+.events span{color:var(--grey);font-size:15px}
+.packs li{display:flex;justify-content:space-between;gap:20px}
+.packs span{font-weight:700;color:var(--wine);text-align:right;flex:none;max-width:9em}
+.packs p{color:var(--grey);font-size:15px}
+details.all summary{cursor:pointer;font-weight:700;color:var(--wine);padding:16px 0}
+.columns{display:grid;gap:56px}
+@media(min-width:800px){.columns{grid-template-columns:1fr 1fr}}
+#fb{display:flex;justify-content:center;min-height:120px;margin-top:20px}
+
+footer{background:#333;color:#fff;padding:48px 0 110px}
+footer a{color:#fff}
+footer p{margin-bottom:8px}
+.dock{display:none}
+@media(max-width:700px){
+ .slides{height:clamp(260px,56vh,520px)}
+ .intro{padding:26px 0 28px}
+ .intro .btn{display:none}
+ .book-top{display:none}
+ .intro .alt{display:block;margin:0}
+ .dock{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:25;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+ .dock a{text-align:center}.dock .btn{flex:1}
+ .dock .call{border:2px solid var(--wine);font-weight:700;text-decoration:none;padding:12px 22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slides img{transition:none}}
+.faq{max-width:780px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:700;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--wine);font-size:1.4em;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding:0 0 18px;color:var(--grey);max-width:38em}
+.faq-more{margin-top:24px}
+.said{margin-top:64px}
+.pair{display:grid;gap:32px;max-width:900px}
+@media(min-width:700px){.pair{grid-template-columns:1fr 1fr}}
+.pair img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:16px}
+h1,h2,h3,blockquote{font-weight:400;font-synthesis:none}
+h2{font-size:clamp(1.85rem,2.9vw,2.35rem)}
+h3{font-size:1.45rem}
+.intro h1{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:6px}
+h1.leaf,h2.leaf{color:#000}
+.leaf::after{content:"";display:block;width:60px;height:34px;margin:10px auto 0;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
+.leaf.left::after{margin-left:0;background-position:left center}
+footer.site{background:#6E0A1E;color:#fff;text-align:center;padding-top:56px;font-size:16px}
+footer.site a{color:#fff}
+.f-top{display:grid;gap:24px;justify-items:center;align-items:center;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.3)}
+.f-top address{font-style:normal;line-height:1.9}
+.f-book{background:#fff;color:#6E0A1E!important;font-weight:700;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;padding:14px 36px;border-radius:2px}
+.f-cols{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 20px;text-align:left;padding:36px 0;border-bottom:1px solid rgba(255,255,255,.3);margin-bottom:28px}
+.f-cols h4{font:400 1.3rem Marcellus,Georgia,serif;margin:0 0 10px;color:#fff}
+.f-cols ul{display:block;list-style:none;margin:0;padding:0}
+.f-cols li{margin-bottom:7px;line-height:1.4}
+.f-cols a{text-decoration:none}.f-cols a:hover{text-decoration:underline}
+.f-honors{font:400 1.15rem Marcellus,Georgia,serif;margin-bottom:14px!important}
+.f-copy{font-size:14px;opacity:.85}
+footer.site :focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(min-width:701px){footer.site{padding-bottom:40px}}
+@media(min-width:800px){.f-top{grid-template-columns:1fr auto 1fr}.f-top>a:first-child{justify-self:start}.f-book{justify-self:end}.f-cols{grid-template-columns:repeat(5,auto);justify-content:space-between}}
+</style>
+<script>document.documentElement.className='js'</script>
+<style>#policies h1{margin-bottom:8px}#policies h3{margin:28px 0 6px}#policies p{max-width:38em;margin:0 0 8px}</style>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0XZZQX42XC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-0XZZQX42XC');
+</script>
+<!-- Facebook Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '259482429451861');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=259482429451861&ev=PageView&noscript=1"
+/></noscript>
+
+<!-- End Facebook Pixel Code -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="bar">
+  <a class="logo" href="indexnew.html"><img src="img/new/logo-wine-264.webp" srcset="img/new/logo-wine-264.webp 264w" sizes="96px" width="132" height="77" alt="The Almondy Inn" class="" fetchpriority="high"></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main"><ul>
+    <li><details><summary>Stay</summary><ul>
+      <li><a href="rooms-new.html">Rooms &amp; Suites</a></li>
+      <li><a href="compare-new.html">Room Comparison</a></li>
+      <li><a href="groups-new.html">Group Bookings</a></li>
+      <li><a href="policies-new.html">Inn Policies &amp; FAQs</a></li>
+      <li><a target="_blank" rel="noopener" href="https://cloud.threshold360.com/locations/7837788?cta_label=&cta_url=&analyticsSource=websiteTopBar">Inn Virtual Tour</a></li>
+    </ul></details></li>
+    <li><details><summary>Amenities</summary><ul>
+      <li><a href="features-new.html">Inn Features</a></li>
+      <li><a href="dining-new.html">Food &amp; Beverage</a></li>
+    </ul></details></li>
+    <li><details><summary>Explore</summary><ul>
+      <li><a href="newport-new.html">Newport Guide</a></li>
+      <li><a href="events-new.html">Events Calendar</a></li>
+    </ul></details></li>
+    <li><details><summary>Offers</summary><ul>
+      <li><a href="offers-new.html#packages">Packages</a></li>
+      <li><a href="valentines-getaway-newport-new.html">Valentine's Weekend</a></li>
+      <li><a href="newport-winter-festival-new.html">Newport Winter Festival</a></li>
+      <li><a href="st-patricks-day-newport-new.html">St. Patrick's Day Weekend</a></li>
+      <li><a href="spring-getaways-newport-new.html">Spring Getaways</a></li>
+      <li><a href="newport-midweek-getaways-new.html">Midweek Getaways</a></li>
+      <li><a href="offers-new.html#specialevents">Special Events</a></li>
+      <li><a target="_blank" rel="noopener" href="https://secure.webrez.com/hotel/2029/giftcertificate">Gift Certificates</a></li>
+    </ul></details></li>
+    <li><details><summary>The Inn</summary><ul>
+      <li><a href="gallery-new.html">Gallery</a></li>
+      <li><a href="contact-new.html">Contact &amp; Directions</a></li>
+    </ul></details></li>
+  </ul></nav>
+  <a target="_blank" rel="noopener" class="btn book-top" href="https://secure.webrez.com/hotel/2029?rc_id=14909">Book</a>
+</div>
+</header>
+
+<main id="main">
+<section>
+<div class="wrap faq">
+  <h1 class="leaf left">Accessibility</h1>
+  <p>We want every guest to be able to learn about the inn and plan a stay.</p>
+  <h3>At the inn</h3>
+  <p>Our home is an 1890s Victorian, and there are steps up to the front entrance. The Burgundy Room is on the ground floor.</p>
+  <p>Please call us at <a href="tel:+14018487202">(401) 848-7202</a> before you book. Tell us what you need, and we will explain the entrance, stairs, room and bathroom so you can decide if we are a good fit.</p>
+  <h3>On our website</h3>
+  <p>We aim to make this website easy to use for everyone, including people who use a keyboard or a screen reader, and we keep working to improve it. Some content from other companies, such as the reservation system, virtual tour and video, is outside our control.</p>
+  <h3>Tell us about a problem</h3>
+  <p>If something on the website or at the inn is hard to use, call <a href="tel:+14018487202">(401) 848-7202</a> or email <a href="mailto:innkeepers@almondyinn.com">innkeepers@almondyinn.com</a>. We can also help you book by phone.</p>
+</div>
+</section>
+</main>
+
+<footer class="site">
+<div class="wrap">
+  <div class="f-top">
+    <a href="indexnew.html"><img src="img/new/logo-white-320.webp" width="160" height="94" alt="The Almondy Inn" loading="lazy"></a>
+    <address>25 Pelham Street, Newport, RI 02840<br><a href="tel:+14018487202">(401) 848-7202</a> &nbsp; Toll free <a href="tel:+18004786155">(800) 478-6155</a><br><a href="mailto:innkeepers@almondyinn.com">innkeepers@almondyinn.com</a></address>
+    <a class="f-book" target="_blank" rel="noopener" href="https://secure.webrez.com/hotel/2029?rc_id=14909">Book Now</a>
+  </div>
+  <div class="f-cols"><div><h4>Stay</h4><ul><li><a href="rooms-new.html">Rooms &amp; Suites</a></li>
+      <li><a href="compare-new.html">Room Comparison</a></li>
+      <li><a href="groups-new.html">Group Bookings</a></li>
+      <li><a href="policies-new.html">Inn Policies &amp; FAQs</a></li>
+      <li><a target="_blank" rel="noopener" href="https://cloud.threshold360.com/locations/7837788?cta_label=&cta_url=&analyticsSource=websiteTopBar">Inn Virtual Tour</a></li></ul></div><div><h4>Amenities</h4><ul><li><a href="features-new.html">Inn Features</a></li>
+      <li><a href="dining-new.html">Food &amp; Beverage</a></li></ul></div><div><h4>Explore</h4><ul><li><a href="newport-new.html">Newport Guide</a></li>
+      <li><a href="events-new.html">Events Calendar</a></li></ul></div><div><h4>Offers</h4><ul><li><a href="offers-new.html#packages">Packages</a></li>
+      <li><a href="valentines-getaway-newport-new.html">Valentine's Weekend</a></li>
+      <li><a href="newport-winter-festival-new.html">Newport Winter Festival</a></li>
+      <li><a href="st-patricks-day-newport-new.html">St. Patrick's Day Weekend</a></li>
+      <li><a href="spring-getaways-newport-new.html">Spring Getaways</a></li>
+      <li><a href="newport-midweek-getaways-new.html">Midweek Getaways</a></li>
+      <li><a href="offers-new.html#specialevents">Special Events</a></li>
+      <li><a target="_blank" rel="noopener" href="https://secure.webrez.com/hotel/2029/giftcertificate">Gift Certificates</a></li></ul></div><div><h4>The Inn</h4><ul><li><a href="gallery-new.html">Gallery</a></li>
+      <li><a href="contact-new.html">Contact &amp; Directions</a></li></ul></div></div>
+  <p class="f-honors">AAA Three Diamond. Newport's #1 Inn on Tripadvisor, five years running.</p>
+  <p><a target="_blank" rel="noopener" href="https://www.facebook.com/almondyinn">Facebook</a> &nbsp; <a target="_blank" rel="noopener" href="https://www.instagram.com/almondyinn/">Instagram</a></p>
+  <p class="f-legal"><a href="accessibility-new.html">Accessibility</a> &nbsp;|&nbsp; <a href="privacy-new.html">Privacy</a></p>
+  <p class="f-copy">&copy; 2027 Almondy Inn. All Rights Reserved.</p>
+</div>
+</footer>
+
+<div class="dock"><a class="call" href="tel:+14018487202">Call</a><a target="_blank" rel="noopener" class="btn" href="https://secure.webrez.com/hotel/2029?rc_id=14909">Check availability</a></div>
+
+<script>
+(function(){
+  var btn=document.querySelector('.menu-btn'),nav=document.getElementById('menu'),drops=[].slice.call(nav.querySelectorAll('details'));
+  function setMenu(o){nav.classList.toggle('open',o);btn.setAttribute('aria-expanded',o)}
+  function shut(keep){drops.forEach(function(d){if(d!==keep)d.open=false})}
+  btn.onclick=function(){setMenu(!nav.classList.contains('open'))};
+  document.addEventListener('click',function(e){
+    shut(drops.filter(function(d){return d.contains(e.target)})[0]);
+    if(e.target.closest('nav a')){setMenu(false);shut()}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){setMenu(false);shut()}});
+})();
+</script>
+</body>
+</html>
