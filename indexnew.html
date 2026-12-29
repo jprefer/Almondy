@@ -109,10 +109,10 @@ cite{display:block;font:400 16px 'Source Sans 3',sans-serif;color:var(--grey);ma
 .center{text-align:center}
 #awards{padding-top:0}
 .badges{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:24px;list-style:none}.badges img{width:96px;height:auto}
-.visit{display:grid;gap:24px;margin-top:40px;text-align:left}
-@media(min-width:800px){.visit{grid-template-columns:3fr 2fr}}
-.visit iframe{width:100%;height:340px;border:1px solid var(--line)}
-#weather{min-height:200px}
+.visit{display:grid;gap:24px;margin-top:40px;text-align:left;align-items:start}
+@media(min-width:800px){.visit{grid-template-columns:1fr 1fr}}
+.visit>iframe{display:block;width:100%;height:240px;border:0}
+#weather{min-height:200px}#weather iframe{display:block}#weather a{display:block}
 
 ul.list{list-style:none}
 .list li{border-bottom:1px solid var(--line);padding:14px 0}
@@ -615,5 +615,13 @@ src="https://www.facebook.com/tr?id=259482429451861&ev=PageView&noscript=1"
 })();
 </script>
 
+<script>
+/* keep the map the same height as the weather box, which sets its own size */
+(function(){
+  var w=document.getElementById('weather'),m=document.querySelector('.visit>iframe');
+  if(!w||!m||!('ResizeObserver' in window))return;
+  new ResizeObserver(function(){if(w.offsetHeight>150)m.style.height=w.offsetHeight+'px'}).observe(w);
+})();
+</script>
 </body>
 </html>
