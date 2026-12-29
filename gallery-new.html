@@ -195,6 +195,9 @@ h1,h2,h3,blockquote{font-weight:400;font-synthesis:none}
 h2{font-size:clamp(1.85rem,2.9vw,2.35rem)}
 h3{font-size:1.45rem}
 .intro h1{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:6px}
+h1.leaf,h2.leaf{color:#000}
+.leaf::after{content:"";display:block;width:60px;height:34px;margin:10px auto 0;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
+.leaf.left::after{margin-left:0;background-position:left center}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
@@ -241,10 +244,10 @@ h3{font-size:1.45rem}
 
 <main id="main">
 <section class="pg"><div class="wrap">
-<h1>Gallery</h1>
+<h1 class="leaf">Gallery</h1>
 <p class="intro-line">The house, the rooms, the table and the town. Tap any photo to see it larger.</p>
 <p class="jump"><a href="#inn">The Inn</a><a href="#rooms">Rooms</a><a href="#food">Food and wine</a><a href="#newport">Newport</a></p>
-<h2 class="gh" id="inn">The Inn</h2>
+<h2 class="leaf gh" id="inn">The Inn</h2>
 <ul class="grid">
 <li><a href="img/gallery/dp_003.jpg" data-cap="Front porch in summer"><img src="img/gallery/dp_003.jpg" width="600" height="400" alt="Front porch in summer" loading="lazy" decoding="async"></a></li>
 <li><a href="img/gallery/r_file14.jpeg" data-cap="Parlor"><img src="img/gallery/r_file14.jpeg" width="360" height="240" alt="Parlor" loading="lazy" decoding="async"></a></li>
@@ -300,7 +303,7 @@ h3{font-size:1.45rem}
 <li><a href="img/gallery/dp_040.jpg" data-cap="The Inn"><img src="img/gallery/dp_040.jpg" width="480" height="320" alt="The Inn photo 40" loading="lazy" decoding="async"></a></li>
 <li><a href="img/gallery/dp_041.jpg" data-cap="The Inn"><img src="img/gallery/dp_041.jpg" width="600" height="400" alt="The Inn photo 41" loading="lazy" decoding="async"></a></li>
 </ul>
-<h2 class="gh" id="rooms">Rooms</h2>
+<h2 class="leaf gh" id="rooms">Rooms</h2>
 <ul class="grid">
 <li><a href="img/new/room-burgundy-1.webp" data-cap="Burgundy Room"><img src="img/new/room-burgundy-1.webp" width="750" height="500" alt="Burgundy Room" loading="lazy" decoding="async"></a></li>
 <li><a href="img/new/room-burgundy-2.webp" data-cap="Burgundy Room"><img src="img/new/room-burgundy-2.webp" width="750" height="500" alt="Burgundy Room" loading="lazy" decoding="async"></a></li>
@@ -321,7 +324,7 @@ h3{font-size:1.45rem}
 <li><a href="img/new/room-captain-2.webp" data-cap="Captain&#x27;s Quarters"><img src="img/new/room-captain-2.webp" width="750" height="500" alt="Captain&#x27;s Quarters" loading="lazy" decoding="async"></a></li>
 <li><a href="img/new/room-captain-3.webp" data-cap="Captain&#x27;s Quarters"><img src="img/new/room-captain-3.webp" width="750" height="500" alt="Captain&#x27;s Quarters" loading="lazy" decoding="async"></a></li>
 </ul>
-<h2 class="gh" id="food">Food and wine</h2>
+<h2 class="leaf gh" id="food">Food and wine</h2>
 <ul class="grid">
 <li><a href="img/gallery/dp_044.jpg" data-cap="Lemon pancakes"><img src="img/gallery/dp_044.jpg" width="480" height="320" alt="Lemon pancakes" loading="lazy" decoding="async"></a></li>
 <li><a href="img/gallery/dp_050.jpg" data-cap="Eggs Benedict"><img src="img/gallery/dp_050.jpg" width="480" height="320" alt="Eggs Benedict" loading="lazy" decoding="async"></a></li>
@@ -355,7 +358,7 @@ h3{font-size:1.45rem}
 <li><a href="img/gallery/dp_061.jpg" data-cap="Food and wine"><img src="img/gallery/dp_061.jpg" width="600" height="400" alt="Food and wine photo 18" loading="lazy" decoding="async"></a></li>
 <li><a href="img/gallery/dp_062.jpg" data-cap="Food and wine"><img src="img/gallery/dp_062.jpg" width="600" height="400" alt="Food and wine photo 19" loading="lazy" decoding="async"></a></li>
 </ul>
-<h2 class="gh" id="newport">Newport</h2>
+<h2 class="leaf gh" id="newport">Newport</h2>
 <ul class="grid">
 <li><a href="img/gallery/n_file10.jpeg" data-cap="Newport Bridge and lighthouse"><img src="img/gallery/n_file10.jpeg" width="360" height="240" alt="Newport Bridge and lighthouse" loading="lazy" decoding="async"></a></li>
 <li><a href="img/gallery/dp_073.jpg" data-cap="Castle Hill"><img src="img/gallery/dp_073.jpg" width="480" height="320" alt="Castle Hill" loading="lazy" decoding="async"></a></li>

@@ -162,6 +162,9 @@ h1,h2,h3,blockquote{font-weight:400;font-synthesis:none}
 h2{font-size:clamp(1.85rem,2.9vw,2.35rem)}
 h3{font-size:1.45rem}
 .intro h1{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:6px}
+h1.leaf,h2.leaf{color:#000}
+.leaf::after{content:"";display:block;width:60px;height:34px;margin:10px auto 0;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
+.leaf.left::after{margin-left:0;background-position:left center}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
@@ -209,12 +212,12 @@ h3{font-size:1.45rem}
 <main id="main">
 <section class="page">
 <div class="wrap">
-<h1>Food &amp; Beverage</h1>
+<h1 class="leaf left">Food &amp; Beverage</h1>
 <p class="lead-text">A freshly cooked breakfast, cookies in the afternoon and wine and cheese before dinner.</p>
 <div class="three" style="margin-bottom:40px">
-  <div><img src="img/new/f-breakfast-480.webp" width="480" height="320" alt="Lemon pancakes with blueberries"><h2>Daily Breakfast</h2><p class="when">8:30 to 10:00 am</p><p>Every morning enjoy a freshly cooked breakfast, served at the table.</p></div>
-  <div><img src="img/new/f-cookies-360.webp" width="360" height="240" alt="Plate of chocolate chip cookies"><h2>Fresh Baked Cookies</h2><p class="when">2:00 pm</p><p>Every day is a treat with fresh baked cookies, hot from the oven.</p></div>
-  <div><img src="img/new/f-wine-600.webp" width="600" height="400" alt="Wine glasses, roses and a cheese tray"><h2>Wine &amp; Cheese</h2><p class="when">5:00 to 6:00 pm</p><p>Join us for our guest favorite wine and cheese hour.</p></div>
+  <div><img src="img/new/f-breakfast-480.webp" width="480" height="320" alt="Lemon pancakes with blueberries"><h2 class="leaf left">Daily Breakfast</h2><p class="when">8:30 to 10:00 am</p><p>Every morning enjoy a freshly cooked breakfast, served at the table.</p></div>
+  <div><img src="img/new/f-cookies-360.webp" width="360" height="240" alt="Plate of chocolate chip cookies"><h2 class="leaf left">Fresh Baked Cookies</h2><p class="when">2:00 pm</p><p>Every day is a treat with fresh baked cookies, hot from the oven.</p></div>
+  <div><img src="img/new/f-wine-600.webp" width="600" height="400" alt="Wine glasses, roses and a cheese tray"><h2 class="leaf left">Wine &amp; Cheese</h2><p class="when">5:00 to 6:00 pm</p><p>Join us for our guest favorite wine and cheese hour.</p></div>
 </div>
 <p>Have a food allergy? Please let us know.</p>
 <p><a target="_blank" rel="noopener" class="btn" href="https://secure.webrez.com/hotel/2029?rc_id=14909">Check availability</a></p>

@@ -159,6 +159,9 @@ h1,h2,h3,blockquote{font-weight:400;font-synthesis:none}
 h2{font-size:clamp(1.85rem,2.9vw,2.35rem)}
 h3{font-size:1.45rem}
 .intro h1{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:6px}
+h1.leaf,h2.leaf{color:#000}
+.leaf::after{content:"";display:block;width:60px;height:34px;margin:10px auto 0;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
+.leaf.left::after{margin-left:0;background-position:left center}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
@@ -207,12 +210,12 @@ h3{font-size:1.45rem}
 <section id="packages">
 <div class="wrap columns">
   <div>
-    <h2>Packages</h2>
+    <h2 class="leaf left">Packages</h2>
     <p>Add some spice to your stay. Package prices are added to your room rate, plus tax. Call us at <a href="tel:+14018487202">(401) 848-7202</a>.</p>
     <ul class="list packs"><li><div><strong>Just Because Package I</strong><p>French champagne, a dozen roses, chocolates and 2 cupcakes.</p></div><span>$175</span></li><li><div><strong>Just Because Package II</strong><p>Sparkling wine, a dozen roses, chocolates and 2 cupcakes.</p></div><span>$125</span></li><li><div><strong>Just Because Package III</strong><p>Sparkling wine and a dozen roses.</p></div><span>$75</span></li><li><div><strong>Happy Birthday Package</strong><p>French champagne, roses, chocolate and 2 cupcakes, or customize your options.</p></div><span>Call us</span></li><li><div><strong>Elopement Package</strong><p>Elegant bed and breakfast, stunning architecture and a romantic history make Newport the place to say "I do."</p></div><span>Call us</span></li><li><div><strong>Family &amp; Friends Private Retreat</strong><p>All 6 rooms, up to 16 guests, your own event planner, your own menu and entertainment, personalized happy hour.</p></div><span>Subject to availability</span></li></ul>
   </div>
   <div id="specialevents">
-    <h2>Special Events</h2>
+    <h2 class="leaf left">Special Events</h2>
     <img src="img/new/events-480.webp" srcset="img/new/events-360.webp 360w, img/new/events-480.webp 480w" sizes="(min-width: 800px) 45vw, 100vw" width="480" height="320" alt="Champagne flutes with raspberries and rosemary" class="" loading="lazy" decoding="async">
     <ul class="list">
       <li>C-suite meetings and incentive programs</li>

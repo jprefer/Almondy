@@ -184,6 +184,9 @@ h1,h2,h3,blockquote{font-weight:400;font-synthesis:none}
 h2{font-size:clamp(1.85rem,2.9vw,2.35rem)}
 h3{font-size:1.45rem}
 .intro h1{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:6px}
+h1.leaf,h2.leaf{color:#000}
+.leaf::after{content:"";display:block;width:60px;height:34px;margin:10px auto 0;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
+.leaf.left::after{margin-left:0;background-position:left center}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
@@ -230,7 +233,7 @@ h3{font-size:1.45rem}
 
 <main id="main">
 <section class="pg"><div class="wrap">
-<h1>Compare our rooms</h1>
+<h1 class="leaf">Compare our rooms</h1>
 <p class="intro-line">Every room includes breakfast, free parking, free Wi-Fi, bathrobes and daily maid service.</p>
 <table class="cmp"><thead><tr><th scope="col"><span class="skip">Photo</span></th><th scope="col">Room</th><th scope="col">Sleeps</th><th scope="col">Beds</th><th scope="col">Bath</th><th scope="col">Floor</th><th scope="col">Features</th><th scope="col"><span class="skip">Book</span></th></tr></thead>
 <tbody>

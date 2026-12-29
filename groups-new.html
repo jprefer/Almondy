@@ -184,6 +184,9 @@ h1,h2,h3,blockquote{font-weight:400;font-synthesis:none}
 h2{font-size:clamp(1.85rem,2.9vw,2.35rem)}
 h3{font-size:1.45rem}
 .intro h1{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:6px}
+h1.leaf,h2.leaf{color:#000}
+.leaf::after{content:"";display:block;width:60px;height:34px;margin:10px auto 0;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
+.leaf.left::after{margin-left:0;background-position:left center}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
@@ -230,7 +233,7 @@ h3{font-size:1.45rem}
 
 <main id="main">
 <section class="pg"><div class="wrap">
-<h1>Group Bookings</h1>
+<h1 class="leaf">Group Bookings</h1>
 <p class="intro-line">Take the whole inn: all 6 rooms, up to 16 guests. Subject to availability.</p>
 <div class="cols">
 <div><h3>Family &amp; Friends Private Retreat</h3><p>Your own event planner, your own menu and entertainment, and a personalized happy hour.</p></div>

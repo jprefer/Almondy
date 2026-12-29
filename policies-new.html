@@ -159,6 +159,9 @@ h1,h2,h3,blockquote{font-weight:400;font-synthesis:none}
 h2{font-size:clamp(1.85rem,2.9vw,2.35rem)}
 h3{font-size:1.45rem}
 .intro h1{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:6px}
+h1.leaf,h2.leaf{color:#000}
+.leaf::after{content:"";display:block;width:60px;height:34px;margin:10px auto 0;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
+.leaf.left::after{margin-left:0;background-position:left center}
 </style>
 <script>document.documentElement.className='js'</script>
 <style>#policies h1{margin-bottom:8px}#policies h3{margin:28px 0 6px}#policies p{max-width:38em;margin:0 0 8px}</style>
@@ -295,7 +298,7 @@ h3{font-size:1.45rem}
 <main id="main">
 <section id="policies">
 <div class="wrap faq">
-  <h1>Inn Policies</h1>
+  <h1 class="leaf left">Inn Policies</h1>
   <h3>Check-in</h3>
   <p>Check-in will be handled at Almondy Inn between 3:00 and 7:00 pm. We encourage guests to advise us of their estimated arrival time. For arrivals after 7 pm, prior arrangements to check-in have to be made.</p>
   <h3>Check-out</h3>
@@ -329,7 +332,7 @@ h3{font-size:1.45rem}
 </section>
 <section id="faq" class="tint">
 <div class="wrap faq">
-  <h2>Frequently asked questions</h2>
+  <h2 class="leaf left">Frequently asked questions</h2>
     <details><summary>What time is check-in and check-out?</summary><p>Check-in is between 3:00 and 7:00 pm, and check-out is 11:00 am. If you expect to arrive after 7:00 pm, please arrange it with us ahead of time.</p></details>
     <details><summary>Is breakfast included?</summary><p>Yes. We serve a freshly cooked breakfast every morning from 8:30 to 10:00, with fresh baked cookies at 2:00 pm and wine and cheese from 5:00 to 6:00 pm.</p></details>
     <details><summary>Is there parking?</summary><p>Yes, free off-street parking at the inn, one car per room.</p></details>
