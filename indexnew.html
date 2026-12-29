@@ -199,6 +199,14 @@ main section h2::after{content:"";display:block;width:60px;height:34px;margin:10
 #more .feature h3::after{display:none}
 #more .feature h3{font-size:clamp(1.75rem,2.6vw,2.2rem);margin:0}
 .feature .kicker::after{content:"";display:block;width:60px;height:34px;margin:14px auto 18px;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
+.day{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:40px;text-align:center}
+.day .time{position:relative;color:var(--wine);font-weight:700;margin:0 0 16px;padding-bottom:22px}
+.day .time::after{content:"";position:absolute;bottom:0;left:50%;width:13px;height:13px;margin-left:-6.5px;border-radius:50%;background:var(--wine)}
+.day img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:16px}
+@media(min-width:800px){.day{grid-template-columns:repeat(3,1fr);gap:32px}
+.day li{position:relative}
+.day li+li::before,.day li:not(:last-child)::after{content:"";position:absolute;height:2px;background:var(--wine);opacity:.35;top:calc(1.7em + 14.5px);width:calc(50% + 16px)}
+.day li+li::before{left:-16px}.day li:not(:last-child)::after{right:-16px}}
 main .sub{text-align:center;color:var(--wine);font-style:italic;font-size:1.15rem;margin:-8px 0 24px}
 </style>
 <script>document.documentElement.className='js'</script>
@@ -412,6 +420,16 @@ main .sub{text-align:center;color:var(--wine);font-style:italic;font-size:1.15re
 </div>
 </section>
 
+<section id="day">
+<div class="wrap">
+<h2>A Day at the Almondy</h2>
+<ol class="day">
+  <li><p class="time">8:30 to 10:00 am</p><img src="img/new/f-breakfast-480.webp" width="480" height="320" alt="Lemon pancakes with blueberries" loading="lazy" decoding="async"><h3>Breakfast</h3><p>A freshly cooked breakfast, served at the table.</p></li>
+  <li><p class="time">2:00 pm</p><img src="img/new/f-cookies-360.webp" width="360" height="240" alt="Plate of chocolate chip cookies" loading="lazy" decoding="async"><h3>Fresh Baked Cookies</h3><p>Hot from the oven, every day.</p></li>
+  <li><p class="time">5:00 to 6:00 pm</p><img src="img/new/f-wine-600.webp" width="600" height="400" alt="Wine glasses, roses and a cheese tray" loading="lazy" decoding="async"><h3>Wine &amp; Cheese</h3><p>Our guest favorite, before you head out to dinner.</p></li>
+</ol>
+</div>
+</section>
 <section id="contact" class="center">
 <div class="wrap">
   <h2>Contact Us</h2>
