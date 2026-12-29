@@ -189,6 +189,16 @@ main section h2,main section h3{color:#000}
 main section h2{text-align:center}
 main section h2::after{content:"";display:block;width:60px;height:34px;margin:10px auto 0;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
 #rooms h3::after,#more h3::after{content:"";display:block;width:46px;height:26px;margin:4px auto 0;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
+.feature{display:grid;gap:28px;align-items:center;text-align:center}
+.feature+.feature{margin-top:clamp(56px,7vw,96px)}
+.feature .photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.feature .kicker{color:var(--wine);text-transform:uppercase;letter-spacing:.04em;font-size:1.15rem;margin:8px auto 0;max-width:24em}
+.feature .body{margin:0 auto 24px;max-width:28em}
+.feature .btn{text-transform:uppercase;letter-spacing:.08em;font-weight:400;padding:14px 48px}
+@media(min-width:800px){.feature{grid-template-columns:1.2fr 1fr;gap:56px}.feature.flip{grid-template-columns:1fr 1.2fr}.feature.flip .photo{order:2}.feature .body{text-align:justify;hyphens:auto}}
+#more .feature h3::after{display:none}
+#more .feature h3{font-size:clamp(1.75rem,2.6vw,2.2rem);margin:0}
+.feature .kicker::after{content:"";display:block;width:60px;height:34px;margin:14px auto 18px;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
 main .sub{text-align:center;color:var(--wine);font-style:italic;font-size:1.15rem;margin:-8px 0 24px}
 </style>
 <script>document.documentElement.className='js'</script>
@@ -356,11 +366,25 @@ main .sub{text-align:center;color:var(--wine);font-style:italic;font-size:1.15re
 </section>
 
 <section id="more">
-<div class="wrap pair">
-<div><a href="offers-new.html#packages" tabindex="-1" aria-hidden="true"><img src="img/new/events-480.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></a>
-<h3>Packages &amp; Special Events</h3><p>Romantic packages, birthdays, elopements, meetings and whole inn buy-outs.</p><a class="more" href="offers-new.html#packages">View packages and events</a></div>
-<div><a href="events-new.html" tabindex="-1" aria-hidden="true"><img src="img/new/harbor-480.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></a>
-<h3>Explore Newport</h3><p>Mansions, island beaches, antique shops and restaurants, plus this year's events.</p><a class="more" href="events-new.html">See what's on</a></div>
+<div class="wrap">
+<div class="feature">
+  <a class="photo" href="newport-new.html" tabindex="-1" aria-hidden="true"><img src="img/gallery/dp_084.jpg" width="600" height="400" alt="" loading="lazy" decoding="async"></a>
+  <div>
+    <h3>Explore Newport</h3>
+    <p class="kicker">Your home base in the City by the Sea</p>
+    <p class="body">Newport is where Gilded Age mansions meet Narragansett Bay. Just steps from the inn, you can stroll Bannister's and Bowen's Wharfs or set sail on the harbor. Walk the Cliff Walk, take in Ocean Drive, or visit Fort Adams, Touro Synagogue and the International Tennis Hall of Fame.</p>
+    <a class="btn" href="newport-new.html">Learn more</a>
+  </div>
+</div>
+<div class="feature flip">
+  <a class="photo" href="offers-new.html#packages" tabindex="-1" aria-hidden="true"><img src="img/new/events-480.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></a>
+  <div>
+    <h3>Packages &amp; Special Events</h3>
+    <p class="kicker">Make your stay a celebration</p>
+    <p class="body">Romantic packages, birthdays, elopements, meetings and whole inn buy-outs.</p>
+    <a class="btn" href="offers-new.html#packages">View packages</a>
+  </div>
+</div>
 </div>
 </section>
 
