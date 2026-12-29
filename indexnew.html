@@ -185,10 +185,7 @@ h2{font-size:clamp(1.85rem,2.9vw,2.35rem)}
 h3{font-size:1.45rem}
 .intro h1{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:6px}
 /* Photos open up as you scroll to them */
-@media (prefers-reduced-motion:no-preference){
-.reveal{opacity:0;transform:translate3d(0,16px,0)}
-.reveal.in{opacity:1;transform:translate3d(0,0,0);transition:opacity 1.1s ease-out,transform 1.1s ease-out}
-}
+
 main section h2,main section h3{color:#000}
 main section h2{text-align:center}
 main section h2::after{content:"";display:block;width:60px;height:34px;margin:10px auto 0;background:url(img/new/leaf-wine-180.webp) center/contain no-repeat}
@@ -513,23 +510,6 @@ main .sub{text-align:center;color:var(--wine);font-style:italic;font-size:1.15re
   f.addEventListener('submit',function(e){if(!a||!b){e.preventDefault();show(true)}});
 })();
 </script>
-<script>
-(function(){
-  if(!('IntersectionObserver' in window))return;
-  var pics=[].filter.call(document.querySelectorAll('main section img'),function(i){return !i.closest('.badges')});
-  var io=new IntersectionObserver(function(list){list.forEach(function(e){
-    if(!e.isIntersecting)return;io.unobserve(e.target);
-    var i=e.target.querySelector('img.reveal'),done=false;
-    function show(){if(done)return;done=true;setTimeout(function(){i.classList.add('in')},+i.dataset.wait||0)}
-    /* wait until the photo is ready so it never pops in halfway through the fade */
-    if(i.decode){i.decode().then(show,show);setTimeout(show,2500)}else{show()}
-  })},{rootMargin:'0px 0px -12% 0px'});
-  pics.forEach(function(i){
-    var box=i.parentNode,col=box.closest('.three>div,.pair>div');
-    if(col)i.dataset.wait=[].indexOf.call(col.parentNode.children,col)*180;
-    i.classList.add('reveal');if(box.tagName==='A')box.style.display='block';io.observe(box);
-  });
-})();
-</script>
+
 </body>
 </html>
