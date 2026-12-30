@@ -276,6 +276,7 @@ footer.site :focus-visible{outline:2px solid #fff;outline-offset:3px}
   gtag('js', new Date());
 
   gtag('config', 'G-0XZZQX42XC');
+  gtag('config', 'AW-779951405');
 </script>
 <!-- Facebook Pixel Code -->
 <script>
@@ -446,6 +447,13 @@ src="https://www.facebook.com/tr?id=259482429451861&ev=PageView&noscript=1"
 document.addEventListener('click',function(e){
   var a=e.target.closest&&e.target.closest('a[href^="tel:"]');
   if(a&&typeof gtag==='function')gtag('event','phone_click',{phone_number:a.getAttribute('href').slice(4),page_path:location.pathname});
+});
+</script>
+<script>
+document.addEventListener('click', function (e) {
+  if (e.target.closest && e.target.closest('a[href^="tel:"]') && typeof gtag === 'function') {
+    gtag('event', 'conversion', {send_to: 'AW-779951405/o8OkCPCuh9gdEK269PMC'});
+  }
 });
 </script>
 </body>

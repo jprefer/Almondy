@@ -72,6 +72,7 @@ setup_parameters =
   gtag('js', new Date());
 
   gtag('config', 'G-0XZZQX42XC');
+  gtag('config', 'AW-779951405');
 </script>
 <!-- Facebook Pixel Code -->
 <script>
@@ -1459,5 +1460,12 @@ src="https://www.facebook.com/tr?id=259482429451861&ev=PageView&noscript=1"
 <script  src="js/ie10-viewport-bug-workaround.js"></script>
 <!-- Custom javascript -->
 
+<script>
+document.addEventListener('click', function (e) {
+  if (e.target.closest && e.target.closest('a[href^="tel:"]') && typeof gtag === 'function') {
+    gtag('event', 'conversion', {send_to: 'AW-779951405/o8OkCPCuh9gdEK269PMC'});
+  }
+});
+</script>
 </body>
 </html>
