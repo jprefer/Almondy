@@ -239,6 +239,14 @@ main .visit{margin-top:28px}
 #more{padding-bottom:0}
 #more .pkband{background:#F6F0E9;border-top:1px solid #E6DACB;padding-block:40px;margin-top:40px}
 #more .pkband .feature{margin-block:0}
+@media (max-width:800px),(pointer:coarse){
+.f-top a,.f-cols a,.f-legal a,footer .wrap a,a.more{display:inline-flex;align-items:center;min-height:48px;min-width:48px}
+.f-cols li{margin-block:4px}
+.wrap>p>a[href^="tel:"]:only-child,.wrap>p>a[href^="mailto:"],.wrap>p>a[href*="google.com/maps"],.wrap>p>a[href^="tel:"]~a,.wrap>p>a[href^="tel:"]:first-child{display:inline-flex;align-items:center;min-height:48px}
+.finder select,.finder input{min-height:44px}
+.slide-controls .dot{min-width:40px;height:48px}
+.slide-controls .play{height:48px}
+}
 </style>
 <script>document.documentElement.className='js'</script>
 <script type="application/ld+json">
@@ -323,7 +331,7 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
 n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+f.addEventListener('load',function(){s.parentNode.insertBefore(t,s)})}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '259482429451861');
 fbq('track', 'PageView');
@@ -423,7 +431,7 @@ src="https://www.facebook.com/tr?id=259482429451861&ev=PageView&noscript=1"
       <p class="sub">Historic charm in the heart of downtown</p>
       <p>Step into an 1890's Victorian that has welcomed guests since 2001. With free off-street parking, you can park once and explore Newport on foot. Restaurants, boutiques, galleries and the waterfront at Bannister's and Bowen's Wharfs are just steps from your door, with the famous mansions and beaches close by.</p>
     </div>
-    <div><img src="img/gallery/dp_003.jpg" width="600" height="400" alt="The front porch with hanging flower baskets and the Almondy sign" class="" loading="lazy" decoding="async"></div>
+    <div><img src="img/gallery/dp_003.jpg" srcset="img/gallery/dp_003-w400.webp 400w, img/gallery/dp_003-w600.webp 600w" sizes="(max-width:800px) 100vw, 530px" width="600" height="400" alt="The front porch with hanging flower baskets and the Almondy sign" class="" loading="lazy" decoding="async"></div>
   </div>
 </div>
 </section>
@@ -437,15 +445,15 @@ src="https://www.facebook.com/tr?id=259482429451861&ev=PageView&noscript=1"
 </div>
 <section id="seasons"><div class="wrap">
 <h2 class="leaf">Reasons to Come Now</h2>
-<div class="shots"><figure><a href="newport-midweek-getaways.html"><img src="img/new/p-harbor-sq.webp" width="720" height="720" alt="Newport harbor" loading="lazy" decoding="async"><figcaption>Midweek Getaways</figcaption></a></figure><figure><a href="newport-winter-festival.html"><img src="img/new/p-snow-front.webp" width="720" height="720" alt="The Almondy Inn after a snowfall" loading="lazy" decoding="async"><figcaption>Winter Festival, February 12 to 21</figcaption></a></figure><figure><a href="valentines-getaway-newport.html"><img src="img/new/p-packages-tray.webp" width="900" height="600" alt="Champagne on ice, red roses and treats on a silver tray" loading="lazy" decoding="async"><figcaption>Valentine's Getaway</figcaption></a></figure></div>
+<div class="shots"><figure><a href="newport-midweek-getaways.html"><img src="img/new/p-harbor-sq.webp" srcset="img/new/p-harbor-sq-w400.webp 400w, img/new/p-harbor-sq-w720.webp 720w, img/new/p-harbor-sq.webp 960w" sizes="(max-width:700px) 90vw, 370px" width="720" height="720" alt="Newport harbor" loading="lazy" decoding="async"><figcaption>Midweek Getaways</figcaption></a></figure><figure><a href="newport-winter-festival.html"><img src="img/new/p-snow-front.webp" srcset="img/new/p-snow-front-w400.webp 400w, img/new/p-snow-front-w720.webp 720w, img/new/p-snow-front.webp 960w" sizes="(max-width:700px) 90vw, 370px" width="720" height="720" alt="The Almondy Inn after a snowfall" loading="lazy" decoding="async"><figcaption>Winter Festival, February 12 to 21</figcaption></a></figure><figure><a href="valentines-getaway-newport.html"><img src="img/new/p-packages-tray.webp" srcset="img/new/p-packages-tray-w480.webp 480w, img/new/p-packages-tray-w720.webp 720w, img/new/p-packages-tray.webp 900w" sizes="(max-width:800px) 90vw, 560px" width="900" height="600" alt="Champagne on ice, red roses and treats on a silver tray" loading="lazy" decoding="async"><figcaption>Valentine's Getaway</figcaption></a></figure></div>
 </div></section>
 
 <section id="rooms" class="tint">
 <div class="wrap"><h2 class="leaf">Stay With Us</h2></div>
 <div class="wrap three">
-<div><a href="rooms.html" tabindex="-1" aria-hidden="true"><img src="img/new/plantation-angle-750.webp" width="750" height="500" alt="" loading="lazy" decoding="async"></a>
+<div><a href="rooms.html" tabindex="-1" aria-hidden="true"><img src="img/new/plantation-angle-750.webp" srcset="img/new/plantation-angle-750-w480.webp 480w, img/new/plantation-angle-750.webp 750w" sizes="(max-width:800px) 90vw, 560px" width="750" height="500" alt="" loading="lazy" decoding="async"></a>
 <h3>Rooms &amp; Suites</h3><p>Six rooms and suites with period antiques and private baths. Find the one that feels like yours.</p><a class="more" href="rooms.html">View our rooms</a></div>
-<div><a href="features.html" tabindex="-1" aria-hidden="true"><img src="img/new/captain-window-750.webp" width="750" height="500" alt="" loading="lazy" decoding="async"></a>
+<div><a href="features.html" tabindex="-1" aria-hidden="true"><img src="img/new/captain-window-750.webp" srcset="img/new/captain-window-750-w480.webp 480w, img/new/captain-window-750.webp 750w" sizes="(max-width:800px) 90vw, 560px" width="750" height="500" alt="" loading="lazy" decoding="async"></a>
 <h3>Features &amp; Amenities</h3><p>Soak in a Jacuzzi bath, settle by the fire or wake up to views of the bay, in select rooms.</p><a class="more" href="features.html">View amenities</a></div>
 <div><a href="dining.html" tabindex="-1" aria-hidden="true"><img src="img/new/p-benedict.webp" width="900" height="600" alt="" loading="lazy" decoding="async"></a>
 <h3>Food &amp; Beverage</h3><p>Slow mornings, warm cookies and wine before dinner.</p><a class="more" href="dining.html">View food and drink</a></div>
@@ -460,14 +468,14 @@ src="https://www.facebook.com/tr?id=259482429451861&ev=PageView&noscript=1"
     <h3>Explore Newport</h3>
     <p class="kicker">Your home base in the City by the Sea</p>
     <p class="body">Step out the door into Gilded Age Newport. Stroll the wharfs, set sail on the harbor, follow the Cliff Walk or take the long way around Ocean Drive, then come home to us.</p>
-    <a class="btn" href="newport.html">Learn more</a>
+    <a class="btn" href="newport.html">Explore Newport</a>
   </div>
 </div>
 </div>
 <div class="pkband">
 <div class="wrap">
 <div class="feature flip">
-  <a class="photo" href="offers.html#packages" tabindex="-1" aria-hidden="true"><img src="img/new/p-packages-tray.webp" width="900" height="600" alt="" loading="lazy" decoding="async"></a>
+  <a class="photo" href="offers.html#packages" tabindex="-1" aria-hidden="true"><img src="img/new/p-packages-tray.webp" srcset="img/new/p-packages-tray-w480.webp 480w, img/new/p-packages-tray-w720.webp 720w, img/new/p-packages-tray.webp 900w" sizes="(max-width:800px) 90vw, 560px" width="900" height="600" alt="" loading="lazy" decoding="async"></a>
   <div>
     <h3>Packages &amp; Special Events</h3>
     <p class="kicker">Make your stay a celebration</p>

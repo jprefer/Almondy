@@ -180,6 +180,14 @@ footer.site :focus-visible{outline:2px solid #fff;outline-offset:3px}
 @media(min-width:701px){footer.site{padding-bottom:40px}}
 @media(min-width:800px){.f-top{grid-template-columns:1fr auto 1fr}.f-top>a:first-child{justify-self:start}.f-book{justify-self:end}.f-cols{grid-template-columns:repeat(5,auto);justify-content:space-between}}
 .shots{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:40px 0 24px}.shots figure{flex:1 1 220px;max-width:360px;margin:0}.shots img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}.shots figcaption{color:var(--grey);font-size:15px;padding-top:6px;text-align:left}
+@media (max-width:800px),(pointer:coarse){
+.f-top a,.f-cols a,.f-legal a,footer .wrap a,a.more{display:inline-flex;align-items:center;min-height:48px;min-width:48px}
+.f-cols li{margin-block:4px}
+.wrap>p>a[href^="tel:"]:only-child,.wrap>p>a[href^="mailto:"],.wrap>p>a[href*="google.com/maps"],.wrap>p>a[href^="tel:"]~a,.wrap>p>a[href^="tel:"]:first-child{display:inline-flex;align-items:center;min-height:48px}
+.finder select,.finder input{min-height:44px}
+.slide-controls .dot{min-width:40px;height:48px}
+.slide-controls .play{height:48px}
+}
 </style>
 <script>document.documentElement.className='js'</script>
 <!-- Global site tag (gtag.js) - Google Analytics -->

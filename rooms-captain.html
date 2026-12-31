@@ -203,6 +203,14 @@ footer.site :focus-visible{outline:2px solid #fff;outline-offset:3px}
 .others{display:grid;gap:24px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
 .others img{width:100%;height:auto;margin-bottom:10px}.others h3{margin:0}
 @media(min-width:800px){.shots.six{grid-template-columns:repeat(3,1fr)}.shots.six a:first-child{grid-row:auto}.shots.six a:first-child img{aspect-ratio:3/2}}
+@media (max-width:800px),(pointer:coarse){
+.f-top a,.f-cols a,.f-legal a,footer .wrap a,a.more{display:inline-flex;align-items:center;min-height:48px;min-width:48px}
+.f-cols li{margin-block:4px}
+.wrap>p>a[href^="tel:"]:only-child,.wrap>p>a[href^="mailto:"],.wrap>p>a[href*="google.com/maps"],.wrap>p>a[href^="tel:"]~a,.wrap>p>a[href^="tel:"]:first-child{display:inline-flex;align-items:center;min-height:48px}
+.finder select,.finder input{min-height:44px}
+.slide-controls .dot{min-width:40px;height:48px}
+.slide-controls .play{height:48px}
+}
 </style>
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0XZZQX42XC"></script>
